@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Thư viện học tập</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=Source+Serif+4:ital,opsz,wght@0,8..60,400..700;1,8..60,400..600&display=swap" rel="stylesheet">
+<style>
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: #F8F5EE;
+    color: #11100E;
+    font-family: "Be Vietnam Pro", "Segoe UI", sans-serif;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 32px 18px;
+  }
+  main { width: 100%; max-width: 640px; text-align: center; }
+  h1 {
+    font-family: "Source Serif 4", Georgia, serif;
+    font-size: 34px;
+    font-weight: 700;
+    color: #183E6B;
+    margin: 0 0 8px;
+  }
+  .sub { font-size: 15px; color: #2B2722; margin: 0 0 30px; line-height: 1.6; }
+  .cards { display: grid; gap: 14px; }
+  a.card {
+    display: block;
+    background: #FFFFFF;
+    border: 1.5px solid #E2DACB;
+    border-radius: 14px;
+    padding: 22px 20px;
+    text-decoration: none;
+    color: #11100E;
+    transition: border-color .15s ease, transform .15s ease;
+  }
+  a.card:hover, a.card:active { border-color: #183E6B; transform: translateY(-1px); }
+  .card-title { font-size: 21px; font-weight: 700; color: #183E6B; display: block; margin-bottom: 5px; }
+  .card-desc { font-size: 14px; color: #2B2722; display: block; line-height: 1.55; }
+  .note { margin-top: 24px; font-size: 13px; color: #2B2722; line-height: 1.6; }
+</style>
+</head>
+<body>
+  <main>
+    <h1>Thư viện học tập</h1>
+    <p class="sub">Chọn ngôn ngữ để vào học. Bấm nút bên dưới là mở bài ngay.</p>
+    <div class="cards">
+      <a class="card" href="english/">
+        <span class="card-title">English Studio</span>
+        <span class="card-desc">Đọc, nghe podcast, từ vựng và luyện tập viết &amp; nói theo từng bài.</span>
+      </a>
+      <a class="card" href="chinese/">
+        <span class="card-title">中文工作室</span>
+        <span class="card-desc">Slide thẻ từ, gõ IME, danh sách từ và truyện ngắn tiếng Trung.</span>
+      </a>
+    </div>
+    <p class="note">Trang này chỉ là cửa ngõ. Tiến trình ôn thẻ nằm trong Anki.<br>
+    Các nút tải file <strong>.apkg</strong> chỉ dùng trên máy tính ở nhà.</p>
+  </main>
+</body>
+</html>

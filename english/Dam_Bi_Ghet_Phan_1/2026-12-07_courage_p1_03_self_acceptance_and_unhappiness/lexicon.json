@@ -1,0 +1,4316 @@
+[
+  {
+    "word": "accept",
+    "ipa": "/əkˈsɛpt/",
+    "pos": "Động từ",
+    "meaning_vn": "chấp nhận, đón nhận (con người hiện tại); thừa nhận (một thực tế)",
+    "meaning_eng": "to embrace oneself as one is, or acknowledge a truth without denial",
+    "forms": [
+      "accept",
+      "accepts",
+      "accepted",
+      "accepting"
+    ]
+  },
+  {
+    "word": "acceptance",
+    "ipa": "/əkˈsɛptəns/",
+    "pos": "Danh từ",
+    "meaning_vn": "sự chấp nhận (bản thân hoặc thực tại)",
+    "meaning_eng": "the act of accepting yourself or a difficult truth willingly",
+    "forms": [
+      "acceptance"
+    ]
+  },
+  {
+    "word": "accumulate",
+    "ipa": "/əˈkjuːmjəˌleɪt/",
+    "pos": "Động từ",
+    "meaning_vn": "tích lũy, chất chồng dần lên",
+    "meaning_eng": "to gather or build up a large amount of something over time",
+    "forms": [
+      "accumulate",
+      "accumulates",
+      "accumulated",
+      "accumulating"
+    ]
+  },
+  {
+    "word": "act",
+    "ipa": "/ækt/",
+    "pos": "Danh từ",
+    "meaning_vn": "hành động, cử chỉ có chủ đích",
+    "meaning_eng": "a deliberate deed or thing that someone does",
+    "forms": [
+      "act",
+      "acts"
+    ]
+  },
+  {
+    "word": "actually",
+    "ipa": "/ˈæktʃuəli/",
+    "pos": "Trạng từ",
+    "meaning_vn": "thực sự, trên thực tế",
+    "meaning_eng": "in fact; really and truly",
+    "forms": [
+      "actually"
+    ]
+  },
+  {
+    "word": "add",
+    "ipa": "/æd/",
+    "pos": "Động từ",
+    "meaning_vn": "nói thêm, bổ sung thêm ý",
+    "meaning_eng": "to say something further to expand on a previous statement",
+    "forms": [
+      "add",
+      "adds",
+      "added",
+      "adding"
+    ]
+  },
+  {
+    "word": "Adler",
+    "ipa": "/ˈædlər/",
+    "pos": "Tên riêng",
+    "meaning_vn": "Alfred Adler (1870-1937), nhà tâm thần học người Áo sáng lập Tâm lý học cá nhân",
+    "meaning_eng": "Alfred Adler, the Austrian psychiatrist and founder of Individual Psychology",
+    "forms": [
+      "Adler",
+      "Adler's"
+    ]
+  },
+  {
+    "word": "admit",
+    "ipa": "/ədˈmɪt/",
+    "pos": "Động từ",
+    "meaning_vn": "thừa nhận, công nhận (một sự thật hoặc cái bẫy tranh luận)",
+    "meaning_eng": "to acknowledge reluctantly or accept that something is true",
+    "forms": [
+      "admit",
+      "admits",
+      "admitted",
+      "admitting"
+    ]
+  },
+  {
+    "word": "advice",
+    "ipa": "/ədˈvaɪs/",
+    "pos": "Danh từ",
+    "meaning_vn": "lời khuyên, sự chỉ dẫn",
+    "meaning_eng": "an opinion or suggestion offered to guide someone's decision",
+    "forms": [
+      "advice"
+    ]
+  },
+  {
+    "word": "agathon",
+    "ipa": "/ˈæɡəˌθɑːn/",
+    "pos": "Thuật ngữ chuyên ngành",
+    "meaning_vn": "agathon (vốn là từ Hy Lạp cổ chỉ 'cái thiện', mang nghĩa điều có lợi cho bản thân, không mang nghĩa đạo đức)",
+    "meaning_eng": "an Ancient Greek term (traditionally 'good') meaning beneficial or advantageous to oneself",
+    "forms": [
+      "agathon"
+    ]
+  },
+  {
+    "word": "agree",
+    "ipa": "/əˈɡriː/",
+    "pos": "Động từ",
+    "meaning_vn": "đồng ý, nhận lời",
+    "meaning_eng": "to consent or say yes to a proposal or discussion",
+    "forms": [
+      "agree",
+      "agrees",
+      "agreed",
+      "agreeing"
+    ]
+  },
+  {
+    "word": "already",
+    "ipa": "/ɔːlˈrɛdi/",
+    "pos": "Trạng từ",
+    "meaning_vn": "đã, sẵn rồi",
+    "meaning_eng": "by this time or existing prior to now",
+    "forms": [
+      "already"
+    ]
+  },
+  {
+    "word": "analytical",
+    "ipa": "/ˌænəˈlɪtɪkəl/",
+    "pos": "Tính từ",
+    "meaning_vn": "mang tính phân tích, tư duy logic",
+    "meaning_eng": "using careful reasoning and systematic examination",
+    "forms": [
+      "analytical"
+    ]
+  },
+  {
+    "word": "anyone",
+    "ipa": "/ˈɛniwʌn/",
+    "pos": "Đại từ",
+    "meaning_vn": "bất kỳ ai, ai cũng",
+    "meaning_eng": "any person at all",
+    "forms": [
+      "anyone"
+    ]
+  },
+  {
+    "word": "anything",
+    "ipa": "/ˈɛniθɪŋ/",
+    "pos": "Đại từ",
+    "meaning_vn": "bất cứ điều gì",
+    "meaning_eng": "any thing, matter, or action whatever",
+    "forms": [
+      "anything"
+    ]
+  },
+  {
+    "word": "apply",
+    "ipa": "/əˈplaɪ/",
+    "pos": "Động từ",
+    "meaning_vn": "áp dụng (lập luận, câu hỏi); nộp đơn ứng tuyển",
+    "meaning_eng": "to put a rule, question, or logic into use; to formally request a job",
+    "forms": [
+      "apply",
+      "applies",
+      "applied",
+      "applying"
+    ]
+  },
+  {
+    "word": "argue",
+    "ipa": "/ˈɑːrɡjuː/",
+    "pos": "Động từ",
+    "meaning_vn": "lập luận, đưa ra lý lẽ",
+    "meaning_eng": "to give reasons in support of an idea or opinion",
+    "forms": [
+      "argue",
+      "argues",
+      "argued",
+      "arguing"
+    ]
+  },
+  {
+    "word": "argument",
+    "ipa": "/ˈɑːrɡjəmənt/",
+    "pos": "Danh từ",
+    "meaning_vn": "lập luận, luận điểm",
+    "meaning_eng": "a connected set of reasons supporting a point of view",
+    "forms": [
+      "argument",
+      "arguments"
+    ]
+  },
+  {
+    "word": "armchair theory",
+    "ipa": "/ˈɑːrmˌtʃɛr ˈθɪri/",
+    "pos": "Cụm danh từ",
+    "meaning_vn": "lý thuyết suông, thứ lý thuyết ngồi ghế bành xa rời thực tế",
+    "meaning_eng": "abstract theorizing detached from practical, real-world engagement",
+    "forms": [
+      "armchair theory",
+      "armchair theories"
+    ]
+  },
+  {
+    "word": "as long as",
+    "ipa": "/æz lɔːŋ æz/",
+    "pos": "Cụm liên từ",
+    "meaning_vn": "miễn là, chừng nào mà",
+    "meaning_eng": "on the condition that; provided that",
+    "forms": [
+      "as long as"
+    ]
+  },
+  {
+    "word": "ask",
+    "ipa": "/æsk/",
+    "pos": "Động từ",
+    "meaning_vn": "hỏi, đặt câu hỏi",
+    "meaning_eng": "to put a question to someone",
+    "forms": [
+      "ask",
+      "asks",
+      "asked",
+      "asking"
+    ]
+  },
+  {
+    "word": "at the mercy of",
+    "ipa": "/æt ðə ˈmɜːrsi ʌv/",
+    "pos": "Cụm giới từ",
+    "meaning_vn": "bị phó mặc cho, phụ thuộc hoàn toàn vào",
+    "meaning_eng": "completely under the control or power of something with no defense",
+    "forms": [
+      "at the mercy of"
+    ]
+  },
+  {
+    "word": "Athens",
+    "ipa": "/ˈæθənz/",
+    "pos": "Tên riêng",
+    "meaning_vn": "thành Athens, nơi Socrates thường đối thoại trên đường phố",
+    "meaning_eng": "the ancient Greek city where Socrates held philosophical dialogues",
+    "forms": [
+      "Athens"
+    ]
+  },
+  {
+    "word": "attack",
+    "ipa": "/əˈtæk/",
+    "pos": "Danh từ",
+    "meaning_vn": "sự công kích, mũi tấn công khi tranh luận",
+    "meaning_eng": "a sharp verbal challenge or criticism aimed at someone's view",
+    "forms": [
+      "attack",
+      "attacks"
+    ]
+  },
+  {
+    "word": "autonomy",
+    "ipa": "/ɔːˈtɑːnəmi/",
+    "pos": "Danh từ",
+    "meaning_vn": "quyền tự chủ, khả năng tự quyết định",
+    "meaning_eng": "the freedom and capacity to make your own choices independently",
+    "forms": [
+      "autonomy"
+    ]
+  },
+  {
+    "word": "awkward",
+    "ipa": "/ˈɔːkwərd/",
+    "pos": "Tính từ",
+    "meaning_vn": "lúng túng, gượng gạo, thiếu tự nhiên",
+    "meaning_eng": "uncomfortable, self-conscious, and lacking social ease",
+    "forms": [
+      "awkward"
+    ]
+  },
+  {
+    "word": "awkwardness",
+    "ipa": "/ˈɔːkwərdnəs/",
+    "pos": "Danh từ",
+    "meaning_vn": "sự gượng gạo, cảm giác lúng túng",
+    "meaning_eng": "social discomfort or clumsiness in interaction",
+    "forms": [
+      "awkwardness"
+    ]
+  },
+  {
+    "word": "background",
+    "ipa": "/ˈbækˌɡraʊnd/",
+    "pos": "Danh từ",
+    "meaning_vn": "xuất thân, hoàn cảnh gia đình và nền tảng",
+    "meaning_eng": "the family, social, and economic conditions someone comes from",
+    "forms": [
+      "background",
+      "backgrounds"
+    ]
+  },
+  {
+    "word": "because",
+    "ipa": "/bɪˈkɔːz/",
+    "pos": "Liên từ",
+    "meaning_vn": "bởi vì, do",
+    "meaning_eng": "for the reason that",
+    "forms": [
+      "because"
+    ]
+  },
+  {
+    "word": "become",
+    "ipa": "/bɪˈkʌm/",
+    "pos": "Động từ",
+    "meaning_vn": "trở thành, biến thành",
+    "meaning_eng": "to begin to be; to grow or change into",
+    "forms": [
+      "become",
+      "becomes",
+      "became",
+      "becoming"
+    ]
+  },
+  {
+    "word": "begin",
+    "ipa": "/bɪˈɡɪn/",
+    "pos": "Động từ",
+    "meaning_vn": "bắt đầu, xuất phát",
+    "meaning_eng": "to start from a particular point or condition",
+    "forms": [
+      "begin",
+      "begins",
+      "began",
+      "begun",
+      "beginning"
+    ]
+  },
+  {
+    "word": "blame",
+    "ipa": "/bleɪm/",
+    "pos": "Động từ",
+    "meaning_vn": "đổ lỗi, quy trách nhiệm cho",
+    "meaning_eng": "to hold someone or circumstances responsible for a problem",
+    "forms": [
+      "blame",
+      "blames",
+      "blamed",
+      "blaming"
+    ]
+  },
+  {
+    "word": "boil down to",
+    "ipa": "/bɔɪl daʊn tuː/",
+    "pos": "Cụm động từ",
+    "meaning_vn": "suy cho cùng là, chung quy lại là",
+    "meaning_eng": "to be essentially reducible to one core factor or truth",
+    "forms": [
+      "boil down to",
+      "boils down to",
+      "boiled down to",
+      "boiling down to"
+    ]
+  },
+  {
+    "word": "bookshelf",
+    "ipa": "/ˈbʊkˌʃɛlf/",
+    "pos": "Danh từ",
+    "meaning_vn": "giá sách, kệ sách",
+    "meaning_eng": "a shelf or unit for storing books",
+    "forms": [
+      "bookshelf",
+      "bookshelves"
+    ]
+  },
+  {
+    "word": "boss",
+    "ipa": "/bɔːs/",
+    "pos": "Danh từ",
+    "meaning_vn": "sếp, người quản lý trực tiếp",
+    "meaning_eng": "a person in charge of employees at work",
+    "forms": [
+      "boss",
+      "bosses"
+    ]
+  },
+  {
+    "word": "brain",
+    "ipa": "/breɪn/",
+    "pos": "Danh từ",
+    "meaning_vn": "bộ não, đầu óc",
+    "meaning_eng": "the organ of thought and intelligence inside the head",
+    "forms": [
+      "brain",
+      "brains"
+    ]
+  },
+  {
+    "word": "bring",
+    "ipa": "/brɪŋ/",
+    "pos": "Động từ",
+    "meaning_vn": "mang lại, đem đến (hạnh phúc)",
+    "meaning_eng": "to cause something such as happiness to happen or arrive",
+    "forms": [
+      "bring",
+      "brings",
+      "brought",
+      "bringing"
+    ]
+  },
+  {
+    "word": "build",
+    "ipa": "/bɪld/",
+    "pos": "Động từ",
+    "meaning_vn": "xây dựng, rèn luyện (kỹ năng nghề nghiệp)",
+    "meaning_eng": "to develop and strengthen skills or abilities gradually",
+    "forms": [
+      "build",
+      "builds",
+      "built",
+      "building"
+    ]
+  },
+  {
+    "word": "burnout",
+    "ipa": "/ˈbɜːrnˌaʊt/",
+    "pos": "Danh từ",
+    "meaning_vn": "sự kiệt sức, kiệt quệ tinh thần vì công việc",
+    "meaning_eng": "physical and emotional exhaustion caused by prolonged stress or overwork",
+    "forms": [
+      "burnout"
+    ]
+  },
+  {
+    "word": "cafe",
+    "ipa": "/kæˈfeɪ/",
+    "pos": "Danh từ",
+    "meaning_vn": "quán cà phê",
+    "meaning_eng": "a small coffeehouse where people gather to drink and talk",
+    "forms": [
+      "cafe",
+      "cafes"
+    ]
+  },
+  {
+    "word": "call",
+    "ipa": "/kɔːl/",
+    "pos": "Động từ",
+    "meaning_vn": "gọi là, cho rằng, đánh giá là",
+    "meaning_eng": "to describe or judge something in a particular way",
+    "forms": [
+      "call",
+      "calls",
+      "called",
+      "calling"
+    ]
+  },
+  {
+    "word": "cannot",
+    "ipa": "/ˈkænɑːt/",
+    "pos": "Động từ khuyết thiếu",
+    "meaning_vn": "không thể",
+    "meaning_eng": "used to say that someone or something is unable to do something",
+    "forms": [
+      "cannot"
+    ]
+  },
+  {
+    "word": "card",
+    "ipa": "/kɑːrd/",
+    "pos": "Danh từ",
+    "meaning_vn": "quân bài, lá bài (ẩn dụ hoàn cảnh sống được chia sẵn)",
+    "meaning_eng": "a playing card, often used metaphorically for the circumstances one is given",
+    "forms": [
+      "card",
+      "cards"
+    ]
+  },
+  {
+    "word": "career",
+    "ipa": "/kəˈrɪr/",
+    "pos": "Danh từ",
+    "meaning_vn": "sự nghiệp, con đường nghề nghiệp",
+    "meaning_eng": "the progression of jobs and professional work over a person's life",
+    "forms": [
+      "career",
+      "careers"
+    ]
+  },
+  {
+    "word": "challenge",
+    "ipa": "/ˈtʃælɪndʒ/",
+    "pos": "Động từ",
+    "meaning_vn": "thách thức, chất vấn, vặn hỏi",
+    "meaning_eng": "to question or test the truth of someone's claim",
+    "forms": [
+      "challenge",
+      "challenges",
+      "challenged",
+      "challenging"
+    ]
+  },
+  {
+    "word": "change",
+    "ipa": "/tʃeɪndʒ/",
+    "pos": "Động từ / Danh từ",
+    "meaning_vn": "thay đổi; sự thay đổi",
+    "meaning_eng": "to become different; the act or process of becoming different",
+    "forms": [
+      "change",
+      "changes",
+      "changed",
+      "changing"
+    ]
+  },
+  {
+    "word": "chapter",
+    "ipa": "/ˈtʃæptər/",
+    "pos": "Danh từ",
+    "meaning_vn": "chương sách, phần đọc",
+    "meaning_eng": "a main division of a book",
+    "forms": [
+      "chapter",
+      "chapters"
+    ]
+  },
+  {
+    "word": "character",
+    "ipa": "/ˈkærəktər/",
+    "pos": "Danh từ",
+    "meaning_vn": "tính cách, phẩm chất cá nhân",
+    "meaning_eng": "the mental and moral qualities distinctive to an individual",
+    "forms": [
+      "character",
+      "characters"
+    ]
+  },
+  {
+    "word": "charm",
+    "ipa": "/tʃɑːrm/",
+    "pos": "Danh từ",
+    "meaning_vn": "nét duyên dáng, sức thu hút",
+    "meaning_eng": "an attractive, likable quality that makes people warm to someone",
+    "forms": [
+      "charm",
+      "charms"
+    ]
+  },
+  {
+    "word": "chase",
+    "ipa": "/tʃeɪs/",
+    "pos": "Động từ",
+    "meaning_vn": "chạy theo, mải miết tìm kiếm (lời khuyên hay giải pháp bên ngoài)",
+    "meaning_eng": "to eagerly pursue or seek after something",
+    "forms": [
+      "chase",
+      "chases",
+      "chased",
+      "chasing"
+    ]
+  },
+  {
+    "word": "child",
+    "ipa": "/tʃaɪld/",
+    "pos": "Danh từ",
+    "meaning_vn": "đứa trẻ",
+    "meaning_eng": "a young human being",
+    "forms": [
+      "child",
+      "children"
+    ]
+  },
+  {
+    "word": "choose",
+    "ipa": "/tʃuːz/",
+    "pos": "Động từ",
+    "meaning_vn": "chọn, tự lựa chọn",
+    "meaning_eng": "to decide on one course or state over another",
+    "forms": [
+      "choose",
+      "chooses",
+      "chose",
+      "chosen",
+      "choosing"
+    ]
+  },
+  {
+    "word": "cite",
+    "ipa": "/saɪt/",
+    "pos": "Động từ",
+    "meaning_vn": "viện dẫn, nhắc lại, trích dẫn",
+    "meaning_eng": "to mention an idea, example, or thinker as support for an argument",
+    "forms": [
+      "cite",
+      "cites",
+      "cited",
+      "citing"
+    ]
+  },
+  {
+    "word": "claim",
+    "ipa": "/kleɪm/",
+    "pos": "Động từ",
+    "meaning_vn": "khẳng định, cho rằng, luôn miệng nói",
+    "meaning_eng": "to state that something is true, especially without full proof",
+    "forms": [
+      "claim",
+      "claims",
+      "claimed",
+      "claiming"
+    ]
+  },
+  {
+    "word": "clash",
+    "ipa": "/klæʃ/",
+    "pos": "Danh từ",
+    "meaning_vn": "màn đối đáp căng thẳng, cuộc đụng độ quan điểm",
+    "meaning_eng": "a sharp conflict or heated disagreement between ideas or people",
+    "forms": [
+      "clash",
+      "clashes"
+    ]
+  },
+  {
+    "word": "client",
+    "ipa": "/ˈklaɪənt/",
+    "pos": "Danh từ",
+    "meaning_vn": "khách hàng, đối tác sử dụng dịch vụ",
+    "meaning_eng": "a person or organization receiving professional services",
+    "forms": [
+      "client",
+      "clients"
+    ]
+  },
+  {
+    "word": "collapse",
+    "ipa": "/kəˈlæps/",
+    "pos": "Động từ",
+    "meaning_vn": "sụp đổ, đổ sập xuống",
+    "meaning_eng": "to fall down or give way suddenly under weak support",
+    "forms": [
+      "collapse",
+      "collapses",
+      "collapsed",
+      "collapsing"
+    ]
+  },
+  {
+    "word": "comfort",
+    "ipa": "/ˈkʌmfərt/",
+    "pos": "Danh từ",
+    "meaning_vn": "sự an ủi, cảm giác dễ chịu tạm thời",
+    "meaning_eng": "a feeling of relief or emotional ease",
+    "forms": [
+      "comfort"
+    ]
+  },
+  {
+    "word": "company",
+    "ipa": "/ˈkʌmpəni/",
+    "pos": "Danh từ",
+    "meaning_vn": "công ty, doanh nghiệp",
+    "meaning_eng": "a business organization that employs people",
+    "forms": [
+      "company",
+      "companies"
+    ]
+  },
+  {
+    "word": "compare",
+    "ipa": "/kəmˈpɛr/",
+    "pos": "Động từ",
+    "meaning_vn": "so sánh, đối chiếu",
+    "meaning_eng": "to examine similarities or differences between two people or things",
+    "forms": [
+      "compare",
+      "compares",
+      "compared",
+      "comparing"
+    ]
+  },
+  {
+    "word": "complain",
+    "ipa": "/kəmˈpleɪn/",
+    "pos": "Động từ / Danh động từ",
+    "meaning_vn": "than vãn, phàn nàn; việc than vãn",
+    "meaning_eng": "to express dissatisfaction or annoyance; the act of expressing dissatisfaction",
+    "forms": [
+      "complain",
+      "complains",
+      "complained",
+      "complaining"
+    ]
+  },
+  {
+    "word": "concede",
+    "ipa": "/kənˈsiːd/",
+    "pos": "Động từ",
+    "meaning_vn": "nhượng bộ, chịu thua, công nhận mình sai",
+    "meaning_eng": "to admit, often reluctantly, that an opponent is right or has won",
+    "forms": [
+      "concede",
+      "concedes",
+      "conceded",
+      "conceding"
+    ]
+  },
+  {
+    "word": "condemn",
+    "ipa": "/kənˈdɛm/",
+    "pos": "Động từ",
+    "meaning_vn": "định sẵn, kết án rơi vào số phận bất hạnh không lối thoát",
+    "meaning_eng": "to force or doom someone into an inescapable unhappy state",
+    "forms": [
+      "condemn",
+      "condemns",
+      "condemned",
+      "condemning"
+    ]
+  },
+  {
+    "word": "confess",
+    "ipa": "/kənˈfɛs/",
+    "pos": "Động từ",
+    "meaning_vn": "thú nhận, thừa nhận điều thầm kín",
+    "meaning_eng": "to admit something uncomfortable or deeply personal openly",
+    "forms": [
+      "confess",
+      "confesses",
+      "confessed",
+      "confessing"
+    ]
+  },
+  {
+    "word": "confidence",
+    "ipa": "/ˈkɑːnfɪdəns/",
+    "pos": "Danh từ",
+    "meaning_vn": "sự tự tin",
+    "meaning_eng": "a feeling of assurance and trust in one's own abilities",
+    "forms": [
+      "confidence"
+    ]
+  },
+  {
+    "word": "connection",
+    "ipa": "/kəˈnɛkʃən/",
+    "pos": "Danh từ",
+    "meaning_vn": "mối quan hệ, sự kết nối (xã hội hoặc công việc)",
+    "meaning_eng": "a useful social or professional relationship or link",
+    "forms": [
+      "connection",
+      "connections"
+    ]
+  },
+  {
+    "word": "contrast",
+    "ipa": "/kənˈtræst/",
+    "pos": "Động từ",
+    "meaning_vn": "đặt cạnh để so sánh đối lập",
+    "meaning_eng": "to compare two people or things in order to highlight their differences",
+    "forms": [
+      "contrast",
+      "contrasts",
+      "contrasted",
+      "contrasting"
+    ]
+  },
+  {
+    "word": "conversation",
+    "ipa": "/ˌkɑːnvərˈseɪʃən/",
+    "pos": "Danh từ",
+    "meaning_vn": "cuộc trò chuyện, việc giao tiếp",
+    "meaning_eng": "an informal spoken exchange between two or more people",
+    "forms": [
+      "conversation",
+      "conversations"
+    ]
+  },
+  {
+    "word": "convinced",
+    "ipa": "/kənˈvɪnst/",
+    "pos": "Tính từ",
+    "meaning_vn": "đinh ninh, tin chắc",
+    "meaning_eng": "completely certain or persuaded that something is true",
+    "forms": [
+      "convinced"
+    ]
+  },
+  {
+    "word": "copy",
+    "ipa": "/ˈkɑːpi/",
+    "pos": "Động từ",
+    "meaning_vn": "sao chép, bắt chước",
+    "meaning_eng": "to imitate someone else's behavior, style, or traits",
+    "forms": [
+      "copy",
+      "copies",
+      "copied",
+      "copying"
+    ]
+  },
+  {
+    "word": "corner",
+    "ipa": "/ˈkɔːrnər/",
+    "pos": "Động từ",
+    "meaning_vn": "dồn vào chân tường, đẩy vào thế bí",
+    "meaning_eng": "to trap someone in an argument with no easy way out",
+    "forms": [
+      "corner",
+      "corners",
+      "cornered",
+      "cornering"
+    ]
+  },
+  {
+    "word": "count",
+    "ipa": "/kaʊnt/",
+    "pos": "Động từ",
+    "meaning_vn": "tính là, được xem như là",
+    "meaning_eng": "to be regarded or accepted as having a particular status or value",
+    "forms": [
+      "count",
+      "counts",
+      "counted",
+      "counting"
+    ]
+  },
+  {
+    "word": "counter",
+    "ipa": "/ˈkaʊntər/",
+    "pos": "Động từ",
+    "meaning_vn": "đáp trả, phản bác lại",
+    "meaning_eng": "to reply with an opposing argument or point",
+    "forms": [
+      "counter",
+      "counters",
+      "countered",
+      "countering"
+    ]
+  },
+  {
+    "word": "coworker",
+    "ipa": "/ˈkoʊˌwɜːrkər/",
+    "pos": "Danh từ",
+    "meaning_vn": "đồng nghiệp",
+    "meaning_eng": "a colleague working at the same organization",
+    "forms": [
+      "coworker",
+      "coworkers"
+    ]
+  },
+  {
+    "word": "craft",
+    "ipa": "/kræft/",
+    "pos": "Danh từ",
+    "meaning_vn": "tay nghề, kỹ năng chuyên môn",
+    "meaning_eng": "a skill or area of work requiring practiced expertise",
+    "forms": [
+      "craft",
+      "crafts"
+    ]
+  },
+  {
+    "word": "create",
+    "ipa": "/kriˈeɪt/",
+    "pos": "Động từ",
+    "meaning_vn": "tạo ra, gây ra",
+    "meaning_eng": "to bring something into existence or produce an effect",
+    "forms": [
+      "create",
+      "creates",
+      "created",
+      "creating"
+    ]
+  },
+  {
+    "word": "crimson",
+    "ipa": "/ˈkrɪmzən/",
+    "pos": "Tính từ",
+    "meaning_vn": "đỏ bừng, đỏ thẫm",
+    "meaning_eng": "deep purplish-red in color, as from intense emotion",
+    "forms": [
+      "crimson"
+    ]
+  },
+  {
+    "word": "crowded",
+    "ipa": "/ˈkraʊdɪd/",
+    "pos": "Tính từ",
+    "meaning_vn": "chật kín, đầy ắp",
+    "meaning_eng": "packed tightly with many items or people",
+    "forms": [
+      "crowded"
+    ]
+  },
+  {
+    "word": "cruelty",
+    "ipa": "/ˈkruːəlti/",
+    "pos": "Danh từ",
+    "meaning_vn": "sự tàn nhẫn, độc ác",
+    "meaning_eng": "behavior that deliberately causes pain or suffering to others",
+    "forms": [
+      "cruelty",
+      "cruelties"
+    ]
+  },
+  {
+    "word": "deal",
+    "ipa": "/diːl/",
+    "pos": "Động từ",
+    "meaning_vn": "chia (bài); trao cho ai hoàn cảnh nào đó",
+    "meaning_eng": "to distribute cards or assign circumstances to someone",
+    "forms": [
+      "deal",
+      "deals",
+      "dealt",
+      "dealing"
+    ]
+  },
+  {
+    "word": "debate",
+    "ipa": "/dɪˈbeɪt/",
+    "pos": "Động từ / Danh từ",
+    "meaning_vn": "tranh luận; cuộc tranh luận",
+    "meaning_eng": "to argue opposing viewpoints; a structured discussion of opposing views",
+    "forms": [
+      "debate",
+      "debates",
+      "debated",
+      "debating"
+    ]
+  },
+  {
+    "word": "declare",
+    "ipa": "/dɪˈklɛr/",
+    "pos": "Động từ",
+    "meaning_vn": "tuyên bố, khẳng định dứt khoát",
+    "meaning_eng": "to state something firmly and openly",
+    "forms": [
+      "declare",
+      "declares",
+      "declared",
+      "declaring"
+    ]
+  },
+  {
+    "word": "deep",
+    "ipa": "/diːp/",
+    "pos": "Tính từ",
+    "meaning_vn": "sâu sắc, sâu thẳm",
+    "meaning_eng": "intense, thorough, and strongly felt",
+    "forms": [
+      "deep",
+      "deeper",
+      "deepest"
+    ]
+  },
+  {
+    "word": "deeply",
+    "ipa": "/ˈdiːpli/",
+    "pos": "Trạng từ",
+    "meaning_vn": "sâu sắc, nghiêm trọng, thấm thía",
+    "meaning_eng": "profoundly; to a severe or intense degree",
+    "forms": [
+      "deeply"
+    ]
+  },
+  {
+    "word": "demand",
+    "ipa": "/dɪˈmænd/",
+    "pos": "Động từ",
+    "meaning_vn": "đòi hỏi, yêu cầu",
+    "meaning_eng": "to require something as essential or necessary",
+    "forms": [
+      "demand",
+      "demands",
+      "demanded",
+      "demanding"
+    ]
+  },
+  {
+    "word": "deny",
+    "ipa": "/dɪˈnaɪ/",
+    "pos": "Động từ",
+    "meaning_vn": "phủ nhận, chối bỏ",
+    "meaning_eng": "to state that something is untrue or does not exist",
+    "forms": [
+      "deny",
+      "denies",
+      "denied",
+      "denying"
+    ]
+  },
+  {
+    "word": "despise",
+    "ipa": "/dɪˈspaɪz/",
+    "pos": "Động từ",
+    "meaning_vn": "khinh ghét, chán ghét cay đắng",
+    "meaning_eng": "to feel strong dislike, contempt, or hatred for something",
+    "forms": [
+      "despise",
+      "despises",
+      "despised",
+      "despising"
+    ]
+  },
+  {
+    "word": "dialogue",
+    "ipa": "/ˈdaɪəˌlɔːɡ/",
+    "pos": "Danh từ",
+    "meaning_vn": "cuộc đối thoại, sự trao đổi qua lại",
+    "meaning_eng": "a reasoned discussion between people exploring ideas together",
+    "forms": [
+      "dialogue",
+      "dialogues"
+    ]
+  },
+  {
+    "word": "difficult",
+    "ipa": "/ˈdɪfɪkəlt/",
+    "pos": "Tính từ",
+    "meaning_vn": "khó khăn, không dễ dàng",
+    "meaning_eng": "hard to do, understand, or achieve",
+    "forms": [
+      "difficult"
+    ]
+  },
+  {
+    "word": "dislike",
+    "ipa": "/dɪsˈlaɪk/",
+    "pos": "Động từ",
+    "meaning_vn": "không thích, có ác cảm",
+    "meaning_eng": "to feel aversion toward someone or something",
+    "forms": [
+      "dislike",
+      "dislikes",
+      "disliked",
+      "disliking"
+    ]
+  },
+  {
+    "word": "dismantle",
+    "ipa": "/dɪsˈmæntəl/",
+    "pos": "Động từ",
+    "meaning_vn": "đập tan, bẻ gãy từng bước (một lập luận)",
+    "meaning_eng": "to take apart or refute an argument or system step by step",
+    "forms": [
+      "dismantle",
+      "dismantles",
+      "dismantled",
+      "dismantling"
+    ]
+  },
+  {
+    "word": "easy",
+    "ipa": "/ˈiːzi/",
+    "pos": "Tính từ",
+    "meaning_vn": "dễ dãi, hời hợt, dễ dàng buông lời",
+    "meaning_eng": "given carelessly without deep thought or effort",
+    "forms": [
+      "easy",
+      "easier",
+      "easiest"
+    ]
+  },
+  {
+    "word": "effortlessly",
+    "ipa": "/ˈɛfərtləsli/",
+    "pos": "Trạng từ",
+    "meaning_vn": "một cách dễ dàng, nhẹ nhàng như không",
+    "meaning_eng": "in a natural, smooth way requiring little apparent effort",
+    "forms": [
+      "effortlessly"
+    ]
+  },
+  {
+    "word": "ego",
+    "ipa": "/ˈiːɡoʊ/",
+    "pos": "Danh từ",
+    "meaning_vn": "cái tôi, lòng tự tôn",
+    "meaning_eng": "a person's sense of self-esteem and personal pride",
+    "forms": [
+      "ego",
+      "egos"
+    ]
+  },
+  {
+    "word": "elsewhere",
+    "ipa": "/ˈɛlsˌwɛr/",
+    "pos": "Trạng từ",
+    "meaning_vn": "ở nơi khác, chỗ khác",
+    "meaning_eng": "in or to another place",
+    "forms": [
+      "elsewhere"
+    ]
+  },
+  {
+    "word": "enjoy",
+    "ipa": "/ɪnˈdʒɔɪ/",
+    "pos": "Động từ",
+    "meaning_vn": "thích thú, say sưa với",
+    "meaning_eng": "to take pleasure or satisfaction in doing something",
+    "forms": [
+      "enjoy",
+      "enjoys",
+      "enjoyed",
+      "enjoying"
+    ]
+  },
+  {
+    "word": "enormous",
+    "ipa": "/ɪˈnɔːrməs/",
+    "pos": "Tính từ",
+    "meaning_vn": "khổng lồ, to lớn rõ rệt",
+    "meaning_eng": "extremely large in size, scale, or degree",
+    "forms": [
+      "enormous"
+    ]
+  },
+  {
+    "word": "even",
+    "ipa": "/ˈiːvən/",
+    "pos": "Trạng từ",
+    "meaning_vn": "thậm chí, ngay cả",
+    "meaning_eng": "used to emphasize something surprising or extreme",
+    "forms": [
+      "even"
+    ]
+  },
+  {
+    "word": "event",
+    "ipa": "/ɪˈvɛnt/",
+    "pos": "Danh từ",
+    "meaning_vn": "sự kiện, buổi gặp gỡ",
+    "meaning_eng": "a planned occasion or social gathering",
+    "forms": [
+      "event",
+      "events"
+    ]
+  },
+  {
+    "word": "every",
+    "ipa": "/ˈɛvri/",
+    "pos": "Từ hạn định",
+    "meaning_vn": "mỗi, mọi",
+    "meaning_eng": "referring to all members of a set individually without exception",
+    "forms": [
+      "every"
+    ]
+  },
+  {
+    "word": "everyone",
+    "ipa": "/ˈɛvriwʌn/",
+    "pos": "Đại từ",
+    "meaning_vn": "mọi người, tất cả mọi người",
+    "meaning_eng": "every person",
+    "forms": [
+      "everyone"
+    ]
+  },
+  {
+    "word": "everything",
+    "ipa": "/ˈɛvriθɪŋ/",
+    "pos": "Đại từ",
+    "meaning_vn": "mọi thứ, tất cả mọi điều",
+    "meaning_eng": "all things; every single thing",
+    "forms": [
+      "everything"
+    ]
+  },
+  {
+    "word": "evil",
+    "ipa": "/ˈiːvəl/",
+    "pos": "Danh từ",
+    "meaning_vn": "điều ác, cái xấu xa",
+    "meaning_eng": "morally bad or harmful conduct",
+    "forms": [
+      "evil",
+      "evils"
+    ]
+  },
+  {
+    "word": "exactly",
+    "ipa": "/ɪɡˈzæktli/",
+    "pos": "Trạng từ",
+    "meaning_vn": "chính xác, đúng vậy",
+    "meaning_eng": "used to confirm complete agreement or precision",
+    "forms": [
+      "exactly"
+    ]
+  },
+  {
+    "word": "excuse",
+    "ipa": "/ɪkˈskjuːs/",
+    "pos": "Danh từ",
+    "meaning_vn": "cái cớ, lý do thoái thác",
+    "meaning_eng": "a reason given to justify inaction or avoid responsibility",
+    "forms": [
+      "excuse",
+      "excuses"
+    ]
+  },
+  {
+    "word": "exhausting",
+    "ipa": "/ɪɡˈzɔːstɪŋ/",
+    "pos": "Tính từ",
+    "meaning_vn": "vắt kiệt sức lực, mệt mỏi rã rời",
+    "meaning_eng": "making someone feel completely drained of energy",
+    "forms": [
+      "exhausting"
+    ]
+  },
+  {
+    "word": "expect",
+    "ipa": "/ɪkˈspɛkt/",
+    "pos": "Động từ",
+    "meaning_vn": "trông chờ, kỳ vọng",
+    "meaning_eng": "to believe or demand that someone will provide something",
+    "forms": [
+      "expect",
+      "expects",
+      "expected",
+      "expecting"
+    ]
+  },
+  {
+    "word": "explain",
+    "ipa": "/ɪkˈspleɪn/",
+    "pos": "Động từ",
+    "meaning_vn": "giải thích, làm rõ",
+    "meaning_eng": "to make an idea clear by giving details or reasons",
+    "forms": [
+      "explain",
+      "explains",
+      "explained",
+      "explaining"
+    ]
+  },
+  {
+    "word": "expose",
+    "ipa": "/ɪkˈspoʊz/",
+    "pos": "Động từ",
+    "meaning_vn": "vạch trần, phơi bày",
+    "meaning_eng": "to reveal a hidden motive, flaw, or truth",
+    "forms": [
+      "expose",
+      "exposes",
+      "exposed",
+      "exposing"
+    ]
+  },
+  {
+    "word": "face",
+    "ipa": "/feɪs/",
+    "pos": "Động từ / Danh từ",
+    "meaning_vn": "đối mặt, đương đầu; gương mặt, khuôn mặt",
+    "meaning_eng": "to confront a difficult condition; the front part of the head",
+    "forms": [
+      "face",
+      "faces",
+      "faced",
+      "facing"
+    ]
+  },
+  {
+    "word": "fair enough",
+    "ipa": "/fɛr ɪˈnʌf/",
+    "pos": "Thành ngữ giao tiếp",
+    "meaning_vn": "cũng có lý, nghe hợp lý đấy",
+    "meaning_eng": "used to admit that someone has made a reasonable point",
+    "forms": [
+      "fair enough"
+    ]
+  },
+  {
+    "word": "family",
+    "ipa": "/ˈfæməli/",
+    "pos": "Danh từ",
+    "meaning_vn": "gia đình",
+    "meaning_eng": "a group consisting of parents and children",
+    "forms": [
+      "family",
+      "families"
+    ]
+  },
+  {
+    "word": "far",
+    "ipa": "/fɑːr/",
+    "pos": "Trạng từ",
+    "meaning_vn": "hơn nhiều, vượt xa (dùng nhấn mạnh mức độ so sánh)",
+    "meaning_eng": "to a much greater degree; considerably",
+    "forms": [
+      "far",
+      "farther",
+      "farthest",
+      "further",
+      "furthest"
+    ]
+  },
+  {
+    "word": "favor",
+    "ipa": "/ˈfeɪvər/",
+    "pos": "Động từ",
+    "meaning_vn": "ưa thích hơn, thiên về",
+    "meaning_eng": "to prefer or choose one thing over another",
+    "forms": [
+      "favor",
+      "favors",
+      "favored",
+      "favoring"
+    ]
+  },
+  {
+    "word": "feedback",
+    "ipa": "/ˈfiːdbæk/",
+    "pos": "Danh từ",
+    "meaning_vn": "lời góp ý, phản hồi mang tính xây dựng",
+    "meaning_eng": "helpful comments or criticism about how someone is doing",
+    "forms": [
+      "feedback"
+    ]
+  },
+  {
+    "word": "feel",
+    "ipa": "/fiːl/",
+    "pos": "Động từ",
+    "meaning_vn": "cảm thấy, có cảm giác",
+    "meaning_eng": "to experience an emotion or physical sensation",
+    "forms": [
+      "feel",
+      "feels",
+      "felt",
+      "feeling"
+    ]
+  },
+  {
+    "word": "fierce",
+    "ipa": "/fɪrs/",
+    "pos": "Tính từ",
+    "meaning_vn": "dữ dội, gay gắt, quyết liệt",
+    "meaning_eng": "intense, forceful, and passionate",
+    "forms": [
+      "fierce"
+    ]
+  },
+  {
+    "word": "fix",
+    "ipa": "/fɪks/",
+    "pos": "Động từ",
+    "meaning_vn": "sửa chữa, khắc phục",
+    "meaning_eng": "to repair or solve a flaw or difficulty",
+    "forms": [
+      "fix",
+      "fixes",
+      "fixed",
+      "fixing"
+    ]
+  },
+  {
+    "word": "fixed",
+    "ipa": "/fɪkst/",
+    "pos": "Tính từ",
+    "meaning_vn": "cố định, bất biến, không thể thay đổi",
+    "meaning_eng": "permanently set and unable to change",
+    "forms": [
+      "fixed"
+    ]
+  },
+  {
+    "word": "flatly",
+    "ipa": "/ˈflætli/",
+    "pos": "Trạng từ",
+    "meaning_vn": "thẳng thừng, dứt khoát",
+    "meaning_eng": "in a direct, firm, and uncompromising manner",
+    "forms": [
+      "flatly"
+    ]
+  },
+  {
+    "word": "flush",
+    "ipa": "/flʌʃ/",
+    "pos": "Động từ",
+    "meaning_vn": "đỏ bừng lên, ửng đỏ (vì tức giận)",
+    "meaning_eng": "to turn red in the face from strong emotion",
+    "forms": [
+      "flush",
+      "flushes",
+      "flushed",
+      "flushing"
+    ]
+  },
+  {
+    "word": "for a second",
+    "ipa": "/fɔːr ə ˈsɛkənd/",
+    "pos": "Cụm trạng từ",
+    "meaning_vn": "một chút, một lát",
+    "meaning_eng": "briefly; for a short moment",
+    "forms": [
+      "for a second"
+    ]
+  },
+  {
+    "word": "for the moment",
+    "ipa": "/fɔːr ðə ˈmoʊmənt/",
+    "pos": "Cụm trạng từ",
+    "meaning_vn": "vào lúc này, ở thời điểm hiện tại",
+    "meaning_eng": "for now; at the current stage",
+    "forms": [
+      "for the moment"
+    ]
+  },
+  {
+    "word": "force",
+    "ipa": "/fɔːrs/",
+    "pos": "Động từ",
+    "meaning_vn": "buộc, ép buộc (ai đó phải làm gì)",
+    "meaning_eng": "to compel someone to act or concede against their will",
+    "forms": [
+      "force",
+      "forces",
+      "forced",
+      "forcing"
+    ]
+  },
+  {
+    "word": "form",
+    "ipa": "/fɔːrm/",
+    "pos": "Danh từ",
+    "meaning_vn": "dạng, hình thức, biểu hiện",
+    "meaning_eng": "a particular kind or manifestation of something",
+    "forms": [
+      "form",
+      "forms"
+    ]
+  },
+  {
+    "word": "freeze up",
+    "ipa": "/friːz ʌp/",
+    "pos": "Cụm động từ",
+    "meaning_vn": "khựng lại, đơ người ra (vì căng thẳng, mất tự tin)",
+    "meaning_eng": "to become suddenly stiff or unable to speak or act due to anxiety",
+    "forms": [
+      "freeze up",
+      "freezes up",
+      "froze up",
+      "frozen up",
+      "freezing up"
+    ]
+  },
+  {
+    "word": "friend",
+    "ipa": "/frɛnd/",
+    "pos": "Danh từ",
+    "meaning_vn": "người bạn, bạn bè",
+    "meaning_eng": "a person whom one knows well and likes",
+    "forms": [
+      "friend",
+      "friends"
+    ]
+  },
+  {
+    "word": "from birth",
+    "ipa": "/frʌm bɜːrθ/",
+    "pos": "Cụm trạng từ",
+    "meaning_vn": "từ thuở lọt lòng, ngay từ khi mới sinh ra",
+    "meaning_eng": "from the moment one is born",
+    "forms": [
+      "from birth"
+    ]
+  },
+  {
+    "word": "from the outside",
+    "ipa": "/frʌm ði ˈaʊtˌsaɪd/",
+    "pos": "Cụm trạng từ",
+    "meaning_vn": "nhìn từ bên ngoài vào",
+    "meaning_eng": "as seen by someone observing a situation without being inside it",
+    "forms": [
+      "from the outside"
+    ]
+  },
+  {
+    "word": "frustrated",
+    "ipa": "/ˈfrʌstreɪtɪd/",
+    "pos": "Tính từ",
+    "meaning_vn": "bực bội, ức chế, bất mãn",
+    "meaning_eng": "feeling annoyed or discouraged because things cannot change",
+    "forms": [
+      "frustrated"
+    ]
+  },
+  {
+    "word": "gain",
+    "ipa": "/ɡeɪn/",
+    "pos": "Danh từ",
+    "meaning_vn": "lợi ích, phần lợi thu về",
+    "meaning_eng": "an advantage, benefit, or reward obtained from an action",
+    "forms": [
+      "gain",
+      "gains"
+    ]
+  },
+  {
+    "word": "gap",
+    "ipa": "/ɡæp/",
+    "pos": "Danh từ",
+    "meaning_vn": "khoảng cách, sự chênh lệch",
+    "meaning_eng": "a noticeable difference or inequality between two situations",
+    "forms": [
+      "gap",
+      "gaps"
+    ]
+  },
+  {
+    "word": "gentle",
+    "ipa": "/ˈdʒɛntəl/",
+    "pos": "Tính từ",
+    "meaning_vn": "hiền hậu, dịu dàng, nhân hậu",
+    "meaning_eng": "kind, mild, and caring in manner",
+    "forms": [
+      "gentle"
+    ]
+  },
+  {
+    "word": "gently",
+    "ipa": "/ˈdʒɛntli/",
+    "pos": "Trạng từ",
+    "meaning_vn": "hiền hòa, nhẹ nhàng",
+    "meaning_eng": "in a calm, kind, and mild way",
+    "forms": [
+      "gently"
+    ]
+  },
+  {
+    "word": "genuine",
+    "ipa": "/ˈdʒɛnjuɪn/",
+    "pos": "Tính từ",
+    "meaning_vn": "thực sự, chân chính, đích thực",
+    "meaning_eng": "authentic, real, and sincere",
+    "forms": [
+      "genuine"
+    ]
+  },
+  {
+    "word": "get",
+    "ipa": "/ɡɛt/",
+    "pos": "Động từ",
+    "meaning_vn": "nhận được, có được",
+    "meaning_eng": "to receive or obtain something",
+    "forms": [
+      "get",
+      "gets",
+      "got",
+      "gotten",
+      "getting"
+    ]
+  },
+  {
+    "word": "give",
+    "ipa": "/ɡɪv/",
+    "pos": "Động từ",
+    "meaning_vn": "trao cho, ban cho (tố chất hay hoàn cảnh bẩm sinh)",
+    "meaning_eng": "to grant or hand someone particular traits or circumstances",
+    "forms": [
+      "give",
+      "gives",
+      "gave",
+      "given",
+      "giving"
+    ]
+  },
+  {
+    "word": "global",
+    "ipa": "/ˈɡloʊbəl/",
+    "pos": "Tính từ",
+    "meaning_vn": "toàn cầu, rộng khắp thế giới",
+    "meaning_eng": "relating to or spanning the whole world",
+    "forms": [
+      "global"
+    ]
+  },
+  {
+    "word": "Greek",
+    "ipa": "/ɡriːk/",
+    "pos": "Danh từ",
+    "meaning_vn": "tiếng Hy Lạp, ngôn ngữ Hy Lạp",
+    "meaning_eng": "the language of Greece (ancient or modern)",
+    "forms": [
+      "Greek"
+    ]
+  },
+  {
+    "word": "growth",
+    "ipa": "/ɡroʊθ/",
+    "pos": "Danh từ",
+    "meaning_vn": "sự trưởng thành, sự phát triển",
+    "meaning_eng": "personal development, maturity, and progress",
+    "forms": [
+      "growth"
+    ]
+  },
+  {
+    "word": "habit",
+    "ipa": "/ˈhæbɪt/",
+    "pos": "Danh từ",
+    "meaning_vn": "thói quen",
+    "meaning_eng": "a settled or regular pattern of thought or behavior",
+    "forms": [
+      "habit",
+      "habits"
+    ]
+  },
+  {
+    "word": "happiness",
+    "ipa": "/ˈhæpinəs/",
+    "pos": "Danh từ",
+    "meaning_vn": "hạnh phúc, niềm vui sống",
+    "meaning_eng": "the state of feeling joyful, fulfilled, and content",
+    "forms": [
+      "happiness"
+    ]
+  },
+  {
+    "word": "hate",
+    "ipa": "/heɪt/",
+    "pos": "Động từ",
+    "meaning_vn": "ghét, căm ghét",
+    "meaning_eng": "to feel intense dislike or hostility toward someone or something",
+    "forms": [
+      "hate",
+      "hates",
+      "hated",
+      "hating"
+    ]
+  },
+  {
+    "word": "hear",
+    "ipa": "/hɪr/",
+    "pos": "Động từ",
+    "meaning_vn": "nghe thấy, được lắng nghe",
+    "meaning_eng": "to perceive sound or have one's opinions listened to",
+    "forms": [
+      "hear",
+      "hears",
+      "heard",
+      "hearing"
+    ]
+  },
+  {
+    "word": "hidden",
+    "ipa": "/ˈhɪdən/",
+    "pos": "Tính từ",
+    "meaning_vn": "ẩn giấu, ngầm, chưa lộ ra",
+    "meaning_eng": "concealed or not immediately visible",
+    "forms": [
+      "hidden"
+    ]
+  },
+  {
+    "word": "honest",
+    "ipa": "/ˈɑːnɪst/",
+    "pos": "Tính từ",
+    "meaning_vn": "thẳng thắn, chân thành, trung thực",
+    "meaning_eng": "truthful, direct, and sincere without flattery",
+    "forms": [
+      "honest"
+    ]
+  },
+  {
+    "word": "idea",
+    "ipa": "/aɪˈdiːə/",
+    "pos": "Danh từ",
+    "meaning_vn": "ý tưởng, sáng kiến",
+    "meaning_eng": "a thought, plan, or suggestion",
+    "forms": [
+      "idea",
+      "ideas"
+    ]
+  },
+  {
+    "word": "idle",
+    "ipa": "/ˈaɪdəl/",
+    "pos": "Tính từ",
+    "meaning_vn": "đứng yên, thụ động, không làm gì",
+    "meaning_eng": "inactive, doing nothing to improve or move forward",
+    "forms": [
+      "idle"
+    ]
+  },
+  {
+    "word": "ignore",
+    "ipa": "/ɪɡˈnɔːr/",
+    "pos": "Động từ",
+    "meaning_vn": "làm ngơ, phớt lờ",
+    "meaning_eng": "to refuse to acknowledge or pay attention to something",
+    "forms": [
+      "ignore",
+      "ignores",
+      "ignored",
+      "ignoring"
+    ]
+  },
+  {
+    "word": "improve",
+    "ipa": "/ɪmˈpruːv/",
+    "pos": "Động từ",
+    "meaning_vn": "cải thiện, nâng cao",
+    "meaning_eng": "to make or become better",
+    "forms": [
+      "improve",
+      "improves",
+      "improved",
+      "improving"
+    ]
+  },
+  {
+    "word": "insist",
+    "ipa": "/ɪnˈsɪst/",
+    "pos": "Động từ",
+    "meaning_vn": "khăng khăng, quả quyết yêu cầu",
+    "meaning_eng": "to demand firmly and refuse to give in",
+    "forms": [
+      "insist",
+      "insists",
+      "insisted",
+      "insisting"
+    ]
+  },
+  {
+    "word": "instead of",
+    "ipa": "/ɪnˈstɛd əv/",
+    "pos": "Cụm giới từ",
+    "meaning_vn": "thay vì",
+    "meaning_eng": "in place of; rather than",
+    "forms": [
+      "instead of"
+    ]
+  },
+  {
+    "word": "introverted",
+    "ipa": "/ˈɪntrəˌvɜːrtɪd/",
+    "pos": "Tính từ",
+    "meaning_vn": "hướng nội, trầm lặng",
+    "meaning_eng": "quiet, reflective, and focused inward rather than socially loud",
+    "forms": [
+      "introverted"
+    ]
+  },
+  {
+    "word": "job",
+    "ipa": "/dʒɑːb/",
+    "pos": "Danh từ",
+    "meaning_vn": "công việc, việc làm",
+    "meaning_eng": "a paid position of regular employment",
+    "forms": [
+      "job",
+      "jobs"
+    ]
+  },
+  {
+    "word": "judge",
+    "ipa": "/dʒʌdʒ/",
+    "pos": "Động từ",
+    "meaning_vn": "đánh giá, nhận định, phán đoán",
+    "meaning_eng": "to form an opinion or conclusion about something",
+    "forms": [
+      "judge",
+      "judges",
+      "judged",
+      "judging"
+    ]
+  },
+  {
+    "word": "just as",
+    "ipa": "/dʒʌst æz/",
+    "pos": "Cụm liên từ",
+    "meaning_vn": "cũng như, hệt như",
+    "meaning_eng": "in the very same way that",
+    "forms": [
+      "just as"
+    ]
+  },
+  {
+    "word": "kakon",
+    "ipa": "/ˈkækɑːn/",
+    "pos": "Thuật ngữ chuyên ngành",
+    "meaning_vn": "kakon (vốn là từ Hy Lạp cổ chỉ 'cái ác', mang nghĩa điều không có lợi / gây bất lợi cho bản thân)",
+    "meaning_eng": "an Ancient Greek term (traditionally 'evil') meaning harmful or disadvantageous to oneself",
+    "forms": [
+      "kakon"
+    ]
+  },
+  {
+    "word": "keep",
+    "ipa": "/kiːp/",
+    "pos": "Động từ",
+    "meaning_vn": "cứ tiếp tục, giữ cho (ở một trạng thái)",
+    "meaning_eng": "to continue doing something or cause someone to stay in a state",
+    "forms": [
+      "keep",
+      "keeps",
+      "kept",
+      "keeping"
+    ]
+  },
+  {
+    "word": "knowledge",
+    "ipa": "/ˈnɑːlɪdʒ/",
+    "pos": "Danh từ",
+    "meaning_vn": "tri thức, kiến thức",
+    "meaning_eng": "information, facts, and understanding acquired through study",
+    "forms": [
+      "knowledge"
+    ]
+  },
+  {
+    "word": "laugh",
+    "ipa": "/læf/",
+    "pos": "Động từ",
+    "meaning_vn": "cười, bật cười",
+    "meaning_eng": "to make sounds of amusement or joy with one's voice",
+    "forms": [
+      "laugh",
+      "laughs",
+      "laughed",
+      "laughing"
+    ]
+  },
+  {
+    "word": "leave",
+    "ipa": "/liːv/",
+    "pos": "Động từ",
+    "meaning_vn": "khiến (ai đó) rơi vào, để lại (ai đó) trong một trạng thái hoặc tình thế",
+    "meaning_eng": "to cause someone to end up or remain in a certain situation",
+    "forms": [
+      "leave",
+      "leaves",
+      "left",
+      "leaving"
+    ]
+  },
+  {
+    "word": "Leo",
+    "ipa": "/ˈliːoʊ/",
+    "pos": "Tên riêng",
+    "meaning_vn": "Leo, tên người đồng nghiệp hướng ngoại của Alex trong podcast",
+    "meaning_eng": "Leo, Alex's outgoing coworker mentioned in the podcast",
+    "forms": [
+      "Leo",
+      "Leo's"
+    ]
+  },
+  {
+    "word": "let",
+    "ipa": "/lɛt/",
+    "pos": "Động từ",
+    "meaning_vn": "để cho, cho phép",
+    "meaning_eng": "to allow something to happen",
+    "forms": [
+      "let",
+      "lets",
+      "letting"
+    ]
+  },
+  {
+    "word": "let's",
+    "ipa": "/lɛts/",
+    "pos": "Động từ rút gọn",
+    "meaning_vn": "hãy, chúng ta hãy (hoặc 'đừng' trong let's not)",
+    "meaning_eng": "used to make a suggestion or urge action together",
+    "forms": [
+      "let's"
+    ]
+  },
+  {
+    "word": "life",
+    "ipa": "/laɪf/",
+    "pos": "Danh từ",
+    "meaning_vn": "cuộc sống, cuộc đời",
+    "meaning_eng": "the existence and everyday experience of a human being",
+    "forms": [
+      "life",
+      "lives"
+    ]
+  },
+  {
+    "word": "like",
+    "ipa": "/laɪk/",
+    "pos": "Giới từ",
+    "meaning_vn": "như, giống như",
+    "meaning_eng": "similar to or in the manner of",
+    "forms": [
+      "like"
+    ]
+  },
+  {
+    "word": "line",
+    "ipa": "/laɪn/",
+    "pos": "Danh từ",
+    "meaning_vn": "câu nói, lời nhận định (đáng nhớ)",
+    "meaning_eng": "a memorable remark, quote, or statement",
+    "forms": [
+      "line",
+      "lines"
+    ]
+  },
+  {
+    "word": "listening",
+    "ipa": "/ˈlɪsənɪŋ/",
+    "pos": "Danh từ",
+    "meaning_vn": "sự lắng nghe, kỹ năng lắng nghe",
+    "meaning_eng": "the act of paying attentive heed to someone speaking",
+    "forms": [
+      "listening"
+    ]
+  },
+  {
+    "word": "logic",
+    "ipa": "/ˈlɑːdʒɪk/",
+    "pos": "Danh từ",
+    "meaning_vn": "lập luận, lô-gic",
+    "meaning_eng": "a coherent system or chain of reasoning",
+    "forms": [
+      "logic"
+    ]
+  },
+  {
+    "word": "look",
+    "ipa": "/lʊk/",
+    "pos": "Động từ",
+    "meaning_vn": "trông có vẻ, có vẻ như",
+    "meaning_eng": "to appear or seem to be in a particular way",
+    "forms": [
+      "look",
+      "looks",
+      "looked",
+      "looking"
+    ]
+  },
+  {
+    "word": "love",
+    "ipa": "/lʌv/",
+    "pos": "Động từ",
+    "meaning_vn": "yêu, yêu mến",
+    "meaning_eng": "to feel deep affection, warmth, or care for someone",
+    "forms": [
+      "love",
+      "loves",
+      "loved",
+      "loving"
+    ]
+  },
+  {
+    "word": "machine",
+    "ipa": "/məˈʃiːn/",
+    "pos": "Danh từ",
+    "meaning_vn": "cỗ máy, máy móc",
+    "meaning_eng": "a mechanical device made of replaceable parts",
+    "forms": [
+      "machine",
+      "machines"
+    ]
+  },
+  {
+    "word": "make",
+    "ipa": "/meɪk/",
+    "pos": "Động từ",
+    "meaning_vn": "khiến, làm cho (ai đó làm gì)",
+    "meaning_eng": "to cause someone to react or do something",
+    "forms": [
+      "make",
+      "makes",
+      "made",
+      "making"
+    ]
+  },
+  {
+    "word": "market value",
+    "ipa": "/ˈmɑːrkɪt ˈvæljuː/",
+    "pos": "Cụm danh từ",
+    "meaning_vn": "giá trị thực tế trên thị trường (lao động)",
+    "meaning_eng": "what someone's skills are genuinely worth to employers in the job market",
+    "forms": [
+      "market value",
+      "market values"
+    ]
+  },
+  {
+    "word": "matter",
+    "ipa": "/ˈmætər/",
+    "pos": "Động từ",
+    "meaning_vn": "quan trọng, có ý nghĩa",
+    "meaning_eng": "to be important or significant",
+    "forms": [
+      "matter",
+      "matters",
+      "mattered",
+      "mattering"
+    ]
+  },
+  {
+    "word": "Maya",
+    "ipa": "/ˈmaɪə/",
+    "pos": "Tên riêng",
+    "meaning_vn": "Maya, nhân vật nữ cố vấn trong hội thoại podcast",
+    "meaning_eng": "Maya, the reflective mentor figure in the podcast conversation",
+    "forms": [
+      "Maya"
+    ]
+  },
+  {
+    "word": "mean",
+    "ipa": "/miːn/",
+    "pos": "Động từ",
+    "meaning_vn": "có nghĩa là",
+    "meaning_eng": "to signify or have a particular definition",
+    "forms": [
+      "mean",
+      "means",
+      "meant",
+      "meaning"
+    ]
+  },
+  {
+    "word": "mediocre",
+    "ipa": "/ˌmiːdiˈoʊkər/",
+    "pos": "Tính từ",
+    "meaning_vn": "tầm thường, bình thường không nổi bật",
+    "meaning_eng": "of only ordinary or average quality; unremarkable",
+    "forms": [
+      "mediocre"
+    ]
+  },
+  {
+    "word": "meeting",
+    "ipa": "/ˈmiːtɪŋ/",
+    "pos": "Danh từ",
+    "meaning_vn": "buổi họp, cuộc họp",
+    "meaning_eng": "an assembly of people for business or discussion",
+    "forms": [
+      "meeting",
+      "meetings"
+    ]
+  },
+  {
+    "word": "mere",
+    "ipa": "/mɪr/",
+    "pos": "Tính từ",
+    "meaning_vn": "chỉ là, đơn thuần chỉ là",
+    "meaning_eng": "nothing more than; used to emphasize how small or shallow something is",
+    "forms": [
+      "mere"
+    ]
+  },
+  {
+    "word": "minute",
+    "ipa": "/ˈmɪnɪt/",
+    "pos": "Danh từ",
+    "meaning_vn": "phút",
+    "meaning_eng": "a period of sixty seconds",
+    "forms": [
+      "minute",
+      "minutes"
+    ]
+  },
+  {
+    "word": "miserable",
+    "ipa": "/ˈmɪzərəbəl/",
+    "pos": "Tính từ",
+    "meaning_vn": "khổ sở, khốn khổ, bất hạnh",
+    "meaning_eng": "deeply unhappy or uncomfortable",
+    "forms": [
+      "miserable"
+    ]
+  },
+  {
+    "word": "misery",
+    "ipa": "/ˈmɪzəri/",
+    "pos": "Danh từ",
+    "meaning_vn": "nỗi khổ tâm, sự khốn khổ",
+    "meaning_eng": "a state of severe emotional distress or unhappiness",
+    "forms": [
+      "misery"
+    ]
+  },
+  {
+    "word": "misfortune",
+    "ipa": "/mɪsˈfɔːrtʃən/",
+    "pos": "Danh từ",
+    "meaning_vn": "nỗi bất hạnh, điều không may",
+    "meaning_eng": "bad luck or an unfortunate condition in life",
+    "forms": [
+      "misfortune",
+      "misfortunes"
+    ]
+  },
+  {
+    "word": "motive",
+    "ipa": "/ˈmoʊtɪv/",
+    "pos": "Danh từ",
+    "meaning_vn": "động cơ, mục đích ẩn sau",
+    "meaning_eng": "the underlying reason or goal driving a person's actions",
+    "forms": [
+      "motive",
+      "motives"
+    ]
+  },
+  {
+    "word": "move forward",
+    "ipa": "/muːv ˈfɔːrwərd/",
+    "pos": "Cụm động từ",
+    "meaning_vn": "tiến lên phía trước, đưa (sự nghiệp) đi lên",
+    "meaning_eng": "to make progress or advance something toward a better stage",
+    "forms": [
+      "move forward",
+      "moves forward",
+      "moved forward",
+      "moving forward",
+      "move ... forward",
+      "moves ... forward",
+      "moved ... forward",
+      "moving ... forward"
+    ]
+  },
+  {
+    "word": "natural",
+    "ipa": "/ˈnætʃərəl/",
+    "pos": "Tính từ",
+    "meaning_vn": "tự nhiên, bẩm sinh",
+    "meaning_eng": "existing in someone inherently rather than artificially forced",
+    "forms": [
+      "natural"
+    ]
+  },
+  {
+    "word": "naturally",
+    "ipa": "/ˈnætʃərəli/",
+    "pos": "Trạng từ",
+    "meaning_vn": "một cách tự nhiên, thuận theo bản tính",
+    "meaning_eng": "in a way that comes easily and fits one's innate style",
+    "forms": [
+      "naturally"
+    ]
+  },
+  {
+    "word": "need",
+    "ipa": "/niːd/",
+    "pos": "Động từ",
+    "meaning_vn": "cần, đòi hỏi",
+    "meaning_eng": "to require something as essential",
+    "forms": [
+      "need",
+      "needs",
+      "needed",
+      "needing"
+    ]
+  },
+  {
+    "word": "networking",
+    "ipa": "/ˈnɛtˌwɜːrkɪŋ/",
+    "pos": "Danh từ / Tính từ",
+    "meaning_vn": "kết nối quan hệ nghề nghiệp, giao lưu mở rộng mạng lưới",
+    "meaning_eng": "the activity of meeting people to build professional contacts",
+    "forms": [
+      "networking"
+    ]
+  },
+  {
+    "word": "never",
+    "ipa": "/ˈnɛvər/",
+    "pos": "Trạng từ",
+    "meaning_vn": "không bao giờ",
+    "meaning_eng": "at no time; not ever",
+    "forms": [
+      "never"
+    ]
+  },
+  {
+    "word": "no amount of",
+    "ipa": "/noʊ əˈmaʊnt ʌv/",
+    "pos": "Cụm từ hạn định",
+    "meaning_vn": "dù bao nhiêu ... đi nữa cũng không",
+    "meaning_eng": "not even a large quantity or degree of something",
+    "forms": [
+      "no amount of"
+    ]
+  },
+  {
+    "word": "nobody",
+    "ipa": "/ˈnoʊbɑːdi/",
+    "pos": "Đại từ",
+    "meaning_vn": "không ai, chẳng ai",
+    "meaning_eng": "no person; not anyone",
+    "forms": [
+      "nobody"
+    ]
+  },
+  {
+    "word": "nonsense",
+    "ipa": "/ˈnɑːnsɛns/",
+    "pos": "Danh từ",
+    "meaning_vn": "điều vô lý, lời nhảm nhí",
+    "meaning_eng": "ideas or statements that seem absurd and make no sense",
+    "forms": [
+      "nonsense"
+    ]
+  },
+  {
+    "word": "note",
+    "ipa": "/noʊt/",
+    "pos": "Động từ",
+    "meaning_vn": "nhận xét, lưu ý",
+    "meaning_eng": "to point out or remark on something calmly",
+    "forms": [
+      "note",
+      "notes",
+      "noted",
+      "noting"
+    ]
+  },
+  {
+    "word": "nothing",
+    "ipa": "/ˈnʌθɪŋ/",
+    "pos": "Đại từ",
+    "meaning_vn": "không gì cả, chẳng thay đổi được gì",
+    "meaning_eng": "not anything; no single thing",
+    "forms": [
+      "nothing"
+    ]
+  },
+  {
+    "word": "now",
+    "ipa": "/naʊ/",
+    "pos": "Trạng từ",
+    "meaning_vn": "bây giờ, giờ đây",
+    "meaning_eng": "at the present time or at this point in the discussion",
+    "forms": [
+      "now"
+    ]
+  },
+  {
+    "word": "observation",
+    "ipa": "/ˌɑːbzərˈveɪʃən/",
+    "pos": "Danh từ",
+    "meaning_vn": "sự quan sát",
+    "meaning_eng": "the habit or skill of watching carefully and noticing details",
+    "forms": [
+      "observation",
+      "observations"
+    ]
+  },
+  {
+    "word": "obsess over",
+    "ipa": "/əbˈsɛs ˈoʊvər/",
+    "pos": "Cụm động từ",
+    "meaning_vn": "mải mê ám ảnh về, bận tâm thái quá về",
+    "meaning_eng": "to think constantly and unhealthily about something",
+    "forms": [
+      "obsess over",
+      "obsesses over",
+      "obsessed over",
+      "obsessing over"
+    ]
+  },
+  {
+    "word": "offer",
+    "ipa": "/ˈɔːfər/",
+    "pos": "Động từ",
+    "meaning_vn": "đưa ra, mang lại (câu trả lời hay sự an ủi)",
+    "meaning_eng": "to present, provide, or hand out something",
+    "forms": [
+      "offer",
+      "offers",
+      "offered",
+      "offering"
+    ]
+  },
+  {
+    "word": "office politics",
+    "ipa": "/ˈɔːfɪs ˈpɑːlətɪks/",
+    "pos": "Cụm danh từ",
+    "meaning_vn": "chuyện phe phái, đấu đá nội bộ công sở",
+    "meaning_eng": "power struggles, gossip, and interpersonal maneuvering within a workplace",
+    "forms": [
+      "office politics"
+    ]
+  },
+  {
+    "word": "okay",
+    "ipa": "/ˌoʊˈkeɪ/",
+    "pos": "Thán từ",
+    "meaning_vn": "được rồi, ổn thôi",
+    "meaning_eng": "used to introduce a thought or signal agreement",
+    "forms": [
+      "okay"
+    ]
+  },
+  {
+    "word": "old",
+    "ipa": "/oʊld/",
+    "pos": "Tính từ",
+    "meaning_vn": "cũ, trước đây (con người cũ)",
+    "meaning_eng": "previous or belonging to one's past state",
+    "forms": [
+      "old",
+      "older",
+      "oldest"
+    ]
+  },
+  {
+    "word": "old man",
+    "ipa": "/oʊld mæn/",
+    "pos": "Cụm danh từ",
+    "meaning_vn": "ông lão, người đàn ông lớn tuổi",
+    "meaning_eng": "an elderly man (referring to the philosopher)",
+    "forms": [
+      "old man",
+      "old men"
+    ]
+  },
+  {
+    "word": "on one's own",
+    "ipa": "/ɑːn wʌnz oʊn/",
+    "pos": "Cụm trạng từ",
+    "meaning_vn": "tự mình, tự lực không nhờ vả ai",
+    "meaning_eng": "independently, without relying on someone else's help",
+    "forms": [
+      "on one's own"
+    ]
+  },
+  {
+    "word": "on top",
+    "ipa": "/ɑːn tɑːp/",
+    "pos": "Cụm trạng từ",
+    "meaning_vn": "lên trên, chất chồng lên trên",
+    "meaning_eng": "placed onto the upper surface of something else",
+    "forms": [
+      "on top"
+    ]
+  },
+  {
+    "word": "once",
+    "ipa": "/wʌns/",
+    "pos": "Trạng từ / Liên từ",
+    "meaning_vn": "trước đây từng; một khi đã",
+    "meaning_eng": "at some time in the past; as soon as",
+    "forms": [
+      "once"
+    ]
+  },
+  {
+    "word": "one",
+    "ipa": "/wʌn/",
+    "pos": "Số từ / Từ hạn định",
+    "meaning_vn": "một",
+    "meaning_eng": "the number 1; a single person or thing",
+    "forms": [
+      "one"
+    ]
+  },
+  {
+    "word": "oneself",
+    "ipa": "/wʌnˈsɛlf/",
+    "pos": "Đại từ",
+    "meaning_vn": "chính bản thân mình",
+    "meaning_eng": "the reflexive form referring back to a person themselves",
+    "forms": [
+      "oneself"
+    ]
+  },
+  {
+    "word": "outdated",
+    "ipa": "/ˌaʊtˈdeɪtɪd/",
+    "pos": "Tính từ",
+    "meaning_vn": "lỗi thời, lạc hậu",
+    "meaning_eng": "old-fashioned and no longer relevant",
+    "forms": [
+      "outdated"
+    ]
+  },
+  {
+    "word": "overnight",
+    "ipa": "/ˌoʊvərˈnaɪt/",
+    "pos": "Trạng từ",
+    "meaning_vn": "chỉ sau một đêm, trong chớp mắt",
+    "meaning_eng": "suddenly or in a very short span of time",
+    "forms": [
+      "overnight"
+    ]
+  },
+  {
+    "word": "parent",
+    "ipa": "/ˈpɛrənt/",
+    "pos": "Danh từ",
+    "meaning_vn": "cha, mẹ",
+    "meaning_eng": "a mother or father",
+    "forms": [
+      "parent",
+      "parents"
+    ]
+  },
+  {
+    "word": "pay",
+    "ipa": "/peɪ/",
+    "pos": "Động từ",
+    "meaning_vn": "trả, chi trả (tiền nhà)",
+    "meaning_eng": "to give money in exchange for goods or bills",
+    "forms": [
+      "pay",
+      "pays",
+      "paid",
+      "paying"
+    ]
+  },
+  {
+    "word": "payoff",
+    "ipa": "/ˈpeɪˌɔːf/",
+    "pos": "Danh từ",
+    "meaning_vn": "phần thưởng, lợi ích thu được",
+    "meaning_eng": "an advantage or reward gained from a behavior or choice",
+    "forms": [
+      "payoff",
+      "payoffs"
+    ]
+  },
+  {
+    "word": "peace of mind",
+    "ipa": "/piːs ʌv maɪnd/",
+    "pos": "Cụm danh từ",
+    "meaning_vn": "sự bình yên trong tâm trí, sự thanh thản tinh thần",
+    "meaning_eng": "a calm mental state free from worry or distress",
+    "forms": [
+      "peace of mind"
+    ]
+  },
+  {
+    "word": "peer",
+    "ipa": "/pɪr/",
+    "pos": "Danh từ",
+    "meaning_vn": "người đồng trang lứa, bạn cùng lứa",
+    "meaning_eng": "a person of the same age, status, or career stage",
+    "forms": [
+      "peer",
+      "peers"
+    ]
+  },
+  {
+    "word": "people",
+    "ipa": "/ˈpiːpəl/",
+    "pos": "Danh từ",
+    "meaning_vn": "con người, mọi người",
+    "meaning_eng": "human beings in general",
+    "forms": [
+      "people"
+    ]
+  },
+  {
+    "word": "perceived",
+    "ipa": "/pərˈsiːvd/",
+    "pos": "Tính từ",
+    "meaning_vn": "được cảm nhận là, tự cho là",
+    "meaning_eng": "seen or interpreted by someone as being true",
+    "forms": [
+      "perceived"
+    ]
+  },
+  {
+    "word": "person",
+    "ipa": "/ˈpɜːrsən/",
+    "pos": "Danh từ",
+    "meaning_vn": "một con người, một cá nhân",
+    "meaning_eng": "an individual human being",
+    "forms": [
+      "person",
+      "person's"
+    ]
+  },
+  {
+    "word": "personality",
+    "ipa": "/ˌpɜːrsəˈnælɪti/",
+    "pos": "Danh từ",
+    "meaning_vn": "tính cách, cá tính",
+    "meaning_eng": "the characteristic patterns of behavior and emotion in a person",
+    "forms": [
+      "personality",
+      "personalities"
+    ]
+  },
+  {
+    "word": "philosopher",
+    "ipa": "/fɪˈlɑːsəfər/",
+    "pos": "Danh từ",
+    "meaning_vn": "triết gia, nhà triết học",
+    "meaning_eng": "a scholar or thinker who studies fundamental questions of life and reason",
+    "forms": [
+      "philosopher",
+      "philosophers",
+      "philosopher's"
+    ]
+  },
+  {
+    "word": "philosophy",
+    "ipa": "/fɪˈlɑːsəfi/",
+    "pos": "Danh từ",
+    "meaning_vn": "triết học, học thuyết triết lý",
+    "meaning_eng": "a systematic study or school of thought about existence and meaning",
+    "forms": [
+      "philosophy",
+      "philosophies"
+    ]
+  },
+  {
+    "word": "pick",
+    "ipa": "/pɪk/",
+    "pos": "Động từ",
+    "meaning_vn": "chọn, lựa chọn",
+    "meaning_eng": "to choose one specific option or task",
+    "forms": [
+      "pick",
+      "picks",
+      "picked",
+      "picking"
+    ]
+  },
+  {
+    "word": "pitch",
+    "ipa": "/pɪtʃ/",
+    "pos": "Động từ",
+    "meaning_vn": "đề xuất, trình bày thuyết phục (ý tưởng riêng)",
+    "meaning_eng": "to present an idea or proposal persuasively to others",
+    "forms": [
+      "pitch",
+      "pitches",
+      "pitched",
+      "pitching"
+    ]
+  },
+  {
+    "word": "point to",
+    "ipa": "/pɔɪnt tuː/",
+    "pos": "Cụm động từ",
+    "meaning_vn": "chỉ tay lên, hướng về phía",
+    "meaning_eng": "to direct a finger or attention toward something",
+    "forms": [
+      "point to",
+      "points to",
+      "pointed to",
+      "pointing to"
+    ]
+  },
+  {
+    "word": "possibly",
+    "ipa": "/ˈpɑːsəbli/",
+    "pos": "Trạng từ",
+    "meaning_vn": "có thể, làm sao có thể",
+    "meaning_eng": "used to emphasize surprise or doubt about whether something could happen",
+    "forms": [
+      "possibly"
+    ]
+  },
+  {
+    "word": "poverty",
+    "ipa": "/ˈpɑːvərti/",
+    "pos": "Danh từ",
+    "meaning_vn": "sự nghèo đói, cảnh túng thiếu",
+    "meaning_eng": "the state of having very little money or material resources",
+    "forms": [
+      "poverty"
+    ]
+  },
+  {
+    "word": "praise",
+    "ipa": "/preɪz/",
+    "pos": "Danh từ",
+    "meaning_vn": "lời khen ngợi, sự tán dương",
+    "meaning_eng": "words expressing approval, admiration, or compliments",
+    "forms": [
+      "praise",
+      "praises"
+    ]
+  },
+  {
+    "word": "precede",
+    "ipa": "/prɪˈsiːd/",
+    "pos": "Động từ",
+    "meaning_vn": "đi trước, xảy ra trước",
+    "meaning_eng": "to come before something else in time or order",
+    "forms": [
+      "precede",
+      "precedes",
+      "preceded",
+      "preceding"
+    ]
+  },
+  {
+    "word": "present",
+    "ipa": "/ˈprɛzənt/",
+    "pos": "Tính từ",
+    "meaning_vn": "hiện tại, đang tồn tại bây giờ",
+    "meaning_eng": "existing or occurring at the current moment",
+    "forms": [
+      "present"
+    ]
+  },
+  {
+    "word": "pretend",
+    "ipa": "/prɪˈtɛnd/",
+    "pos": "Động từ",
+    "meaning_vn": "giả vờ, làm ra vẻ",
+    "meaning_eng": "to act as if something untrue is actually the case",
+    "forms": [
+      "pretend",
+      "pretends",
+      "pretended",
+      "pretending"
+    ]
+  },
+  {
+    "word": "privilege",
+    "ipa": "/ˈprɪvəlɪdʒ/",
+    "pos": "Danh từ",
+    "meaning_vn": "đặc quyền, sự ưu ái vượt trội từ hoàn cảnh",
+    "meaning_eng": "a special advantage or opportunity enjoyed from birth or status",
+    "forms": [
+      "privilege",
+      "privileges"
+    ]
+  },
+  {
+    "word": "productivity",
+    "ipa": "/ˌprɑːdʌkˈtɪvəti/",
+    "pos": "Danh từ",
+    "meaning_vn": "năng suất, hiệu suất làm việc",
+    "meaning_eng": "the effectiveness of effort in producing results",
+    "forms": [
+      "productivity"
+    ]
+  },
+  {
+    "word": "progress",
+    "ipa": "/ˈprɑːɡrɛs/",
+    "pos": "Danh từ",
+    "meaning_vn": "sự tiến bộ, bước tiến",
+    "meaning_eng": "forward movement toward improvement or a goal",
+    "forms": [
+      "progress"
+    ]
+  },
+  {
+    "word": "project",
+    "ipa": "/ˈprɑːdʒɛkt/",
+    "pos": "Danh từ",
+    "meaning_vn": "dự án, đầu việc cụ thể",
+    "meaning_eng": "a planned piece of work or task with a clear goal",
+    "forms": [
+      "project",
+      "projects"
+    ]
+  },
+  {
+    "word": "protect",
+    "ipa": "/prəˈtɛkt/",
+    "pos": "Động từ",
+    "meaning_vn": "bảo vệ, che chắn",
+    "meaning_eng": "to keep someone or something safe from harm or embarrassment",
+    "forms": [
+      "protect",
+      "protects",
+      "protected",
+      "protecting"
+    ]
+  },
+  {
+    "word": "protest",
+    "ipa": "/ˈproʊtɛst/",
+    "pos": "Danh từ",
+    "meaning_vn": "sự phản đối, lời phản kháng",
+    "meaning_eng": "a strong expression of objection or disagreement",
+    "forms": [
+      "protest",
+      "protests"
+    ]
+  },
+  {
+    "word": "proudly",
+    "ipa": "/ˈpraʊdli/",
+    "pos": "Trạng từ",
+    "meaning_vn": "một cách tự hào",
+    "meaning_eng": "with deep pride and satisfaction",
+    "forms": [
+      "proudly"
+    ]
+  },
+  {
+    "word": "public",
+    "ipa": "/ˈpʌblɪk/",
+    "pos": "Tính từ",
+    "meaning_vn": "công khai, trước mặt người khác",
+    "meaning_eng": "open and visible to other people rather than private",
+    "forms": [
+      "public"
+    ]
+  },
+  {
+    "word": "question",
+    "ipa": "/ˈkwɛstʃən/",
+    "pos": "Danh từ",
+    "meaning_vn": "câu hỏi, vấn đề đặt ra",
+    "meaning_eng": "a sentence or problem asked to test or examine an idea",
+    "forms": [
+      "question",
+      "questions"
+    ]
+  },
+  {
+    "word": "quick fix",
+    "ipa": "/kwɪk fɪks/",
+    "pos": "Cụm danh từ",
+    "meaning_vn": "giải pháp nhanh gọn, cách giải quyết tạm bợ",
+    "meaning_eng": "an easy, temporary solution that does not solve the deeper problem",
+    "forms": [
+      "quick fix",
+      "quick fixes"
+    ]
+  },
+  {
+    "word": "quiet",
+    "ipa": "/ˈkwaɪət/",
+    "pos": "Tính từ",
+    "meaning_vn": "tĩnh lặng, điềm tĩnh, thầm lặng",
+    "meaning_eng": "calm, peaceful, and free of loud noise or showiness",
+    "forms": [
+      "quiet",
+      "quieter",
+      "quietest"
+    ]
+  },
+  {
+    "word": "quietly",
+    "ipa": "/ˈkwaɪətli/",
+    "pos": "Trạng từ",
+    "meaning_vn": "âm thầm, lặng lẽ",
+    "meaning_eng": "subtly and without drawing attention",
+    "forms": [
+      "quietly"
+    ]
+  },
+  {
+    "word": "quote",
+    "ipa": "/kwoʊt/",
+    "pos": "Động từ",
+    "meaning_vn": "dẫn lời, trích dẫn",
+    "meaning_eng": "to repeat the exact words or thought of another person",
+    "forms": [
+      "quote",
+      "quotes",
+      "quoted",
+      "quoting"
+    ]
+  },
+  {
+    "word": "rather than",
+    "ipa": "/ˈræðər ðæn/",
+    "pos": "Cụm liên từ",
+    "meaning_vn": "thay vì, hơn là",
+    "meaning_eng": "instead of",
+    "forms": [
+      "rather than"
+    ]
+  },
+  {
+    "word": "read",
+    "ipa": "/riːd/",
+    "pos": "Động từ",
+    "meaning_vn": "đọc",
+    "meaning_eng": "to look at and understand written words",
+    "forms": [
+      "read",
+      "reads",
+      "reading"
+    ]
+  },
+  {
+    "word": "ready-made answer",
+    "ipa": "/ˌrɛdiˈmeɪd ˈænsər/",
+    "pos": "Cụm danh từ",
+    "meaning_vn": "đáp án làm sẵn, câu trả lời có sẵn",
+    "meaning_eng": "a prepackaged solution handed over without requiring personal reflection",
+    "forms": [
+      "ready-made answer",
+      "ready-made answers"
+    ]
+  },
+  {
+    "word": "real",
+    "ipa": "/ˈriːəl/",
+    "pos": "Tính từ",
+    "meaning_vn": "thật sự, có thật, đích thực",
+    "meaning_eng": "actual, genuine, and not imagined",
+    "forms": [
+      "real"
+    ]
+  },
+  {
+    "word": "reality",
+    "ipa": "/riˈælɪti/",
+    "pos": "Danh từ",
+    "meaning_vn": "thực tế, hiện thực",
+    "meaning_eng": "the actual state of things as they exist in life",
+    "forms": [
+      "reality",
+      "realities"
+    ]
+  },
+  {
+    "word": "reason",
+    "ipa": "/ˈriːzən/",
+    "pos": "Danh từ",
+    "meaning_vn": "lý do, nguyên cớ",
+    "meaning_eng": "an explanation or motive behind a choice",
+    "forms": [
+      "reason",
+      "reasons"
+    ]
+  },
+  {
+    "word": "reasoning",
+    "ipa": "/ˈriːzənɪŋ/",
+    "pos": "Danh từ",
+    "meaning_vn": "lập luận, chuỗi lý lẽ",
+    "meaning_eng": "the logical thinking behind a conclusion or argument",
+    "forms": [
+      "reasoning"
+    ]
+  },
+  {
+    "word": "recognize",
+    "ipa": "/ˈrɛkəɡˌnaɪz/",
+    "pos": "Động từ",
+    "meaning_vn": "nhận ra, nhìn nhận rõ (động cơ ẩn sau hành vi)",
+    "meaning_eng": "to realize, see clearly, or acknowledge the truth or reason behind something",
+    "forms": [
+      "recognize",
+      "recognizes",
+      "recognized",
+      "recognizing"
+    ]
+  },
+  {
+    "word": "refuse",
+    "ipa": "/rɪˈfjuːz/",
+    "pos": "Động từ",
+    "meaning_vn": "từ chối, khước từ",
+    "meaning_eng": "to decline or say no to doing or accepting something",
+    "forms": [
+      "refuse",
+      "refuses",
+      "refused",
+      "refusing"
+    ]
+  },
+  {
+    "word": "reject",
+    "ipa": "/rɪˈdʒɛkt/",
+    "pos": "Động từ",
+    "meaning_vn": "bác bỏ, khước từ thẳng",
+    "meaning_eng": "to dismiss or refuse to accept an idea",
+    "forms": [
+      "reject",
+      "rejects",
+      "rejected",
+      "rejecting"
+    ]
+  },
+  {
+    "word": "rejection",
+    "ipa": "/rɪˈdʒɛkʃən/",
+    "pos": "Danh từ",
+    "meaning_vn": "sự từ chối, sự khước từ",
+    "meaning_eng": "the act of being turned down or not accepted",
+    "forms": [
+      "rejection",
+      "rejections"
+    ]
+  },
+  {
+    "word": "relief",
+    "ipa": "/rɪˈliːf/",
+    "pos": "Danh từ",
+    "meaning_vn": "sự nhẹ nhõm, giải pháp xoa dịu tạm thời",
+    "meaning_eng": "a temporary easing of anxiety or discomfort",
+    "forms": [
+      "relief"
+    ]
+  },
+  {
+    "word": "remain",
+    "ipa": "/rɪˈmeɪn/",
+    "pos": "Động từ",
+    "meaning_vn": "vẫn giữ nguyên, tiếp tục ở trạng thái",
+    "meaning_eng": "to continue to stay in a particular condition",
+    "forms": [
+      "remain",
+      "remains",
+      "remained",
+      "remaining"
+    ]
+  },
+  {
+    "word": "renew",
+    "ipa": "/rɪˈnuː/",
+    "pos": "Động từ",
+    "meaning_vn": "làm mới, đổi mới lại cách vận hành",
+    "meaning_eng": "to refresh or transform how you use what you already have",
+    "forms": [
+      "renew",
+      "renews",
+      "renewed",
+      "renewing"
+    ]
+  },
+  {
+    "word": "rent",
+    "ipa": "/rɛnt/",
+    "pos": "Danh từ",
+    "meaning_vn": "tiền thuê nhà",
+    "meaning_eng": "a regular payment made for living in a house or apartment",
+    "forms": [
+      "rent"
+    ]
+  },
+  {
+    "word": "replace",
+    "ipa": "/rɪˈpleɪs/",
+    "pos": "Động từ",
+    "meaning_vn": "thay thế, đổi bỏ (con người hiện tại lấy một ai khác)",
+    "meaning_eng": "to swap something out or put someone completely different in its place",
+    "forms": [
+      "replace",
+      "replaces",
+      "replaced",
+      "replacing"
+    ]
+  },
+  {
+    "word": "replacement",
+    "ipa": "/rɪˈpleɪsmənt/",
+    "pos": "Danh từ",
+    "meaning_vn": "sự thay thế (như thay linh kiện máy móc)",
+    "meaning_eng": "the act of swapping something out for a completely different one",
+    "forms": [
+      "replacement",
+      "replacements"
+    ]
+  },
+  {
+    "word": "reply",
+    "ipa": "/rɪˈplaɪ/",
+    "pos": "Động từ",
+    "meaning_vn": "đáp lại, trả lời",
+    "meaning_eng": "to respond to a question or challenge",
+    "forms": [
+      "reply",
+      "replies",
+      "replied",
+      "replying"
+    ]
+  },
+  {
+    "word": "require",
+    "ipa": "/rɪˈkwaɪr/",
+    "pos": "Động từ",
+    "meaning_vn": "đòi hỏi, cần đến",
+    "meaning_eng": "to need something in order to achieve a result",
+    "forms": [
+      "require",
+      "requires",
+      "required",
+      "requiring"
+    ]
+  },
+  {
+    "word": "rescue",
+    "ipa": "/ˈrɛskjuː/",
+    "pos": "Động từ",
+    "meaning_vn": "cứu vãn, giải cứu",
+    "meaning_eng": "to save something from failure or collapse",
+    "forms": [
+      "rescue",
+      "rescues",
+      "rescued",
+      "rescuing"
+    ]
+  },
+  {
+    "word": "resilience",
+    "ipa": "/rɪˈzɪljəns/",
+    "pos": "Danh từ",
+    "meaning_vn": "sức bền tinh thần, khả năng phục hồi và vượt khó",
+    "meaning_eng": "the capacity to withstand setbacks and recover quickly",
+    "forms": [
+      "resilience"
+    ]
+  },
+  {
+    "word": "resume",
+    "ipa": "/ˈrɛzəˌmeɪ/",
+    "pos": "Danh từ",
+    "meaning_vn": "hồ sơ xin việc, sơ yếu lý lịch (CV)",
+    "meaning_eng": "a written summary of one's education and work experience used to apply for jobs",
+    "forms": [
+      "resume",
+      "resumes"
+    ]
+  },
+  {
+    "word": "retreat",
+    "ipa": "/rɪˈtriːt/",
+    "pos": "Động từ",
+    "meaning_vn": "thoái lui, rút lui, né tránh tranh luận",
+    "meaning_eng": "to back away from a challenge or avoid giving a direct answer",
+    "forms": [
+      "retreat",
+      "retreats",
+      "retreated",
+      "retreating"
+    ]
+  },
+  {
+    "word": "right now",
+    "ipa": "/raɪt naʊ/",
+    "pos": "Cụm trạng từ",
+    "meaning_vn": "ngay lúc này, ở hiện tại",
+    "meaning_eng": "at this very moment",
+    "forms": [
+      "right now"
+    ]
+  },
+  {
+    "word": "risk",
+    "ipa": "/rɪsk/",
+    "pos": "Động từ / Danh từ",
+    "meaning_vn": "mạo hiểm, đánh liều; rủi ro",
+    "meaning_eng": "to expose oneself to potential failure or loss; the possibility of loss",
+    "forms": [
+      "risk",
+      "risks",
+      "risked",
+      "risking"
+    ]
+  },
+  {
+    "word": "room",
+    "ipa": "/ruːm/",
+    "pos": "Danh từ",
+    "meaning_vn": "căn phòng",
+    "meaning_eng": "an enclosed space inside a building",
+    "forms": [
+      "room",
+      "rooms"
+    ]
+  },
+  {
+    "word": "safe",
+    "ipa": "/seɪf/",
+    "pos": "Tính từ",
+    "meaning_vn": "an toàn, không phải chịu rủi ro",
+    "meaning_eng": "protected from danger, failure, or embarrassment",
+    "forms": [
+      "safe",
+      "safer",
+      "safest"
+    ]
+  },
+  {
+    "word": "say",
+    "ipa": "/seɪ/",
+    "pos": "Động từ",
+    "meaning_vn": "nói, diễn đạt",
+    "meaning_eng": "to speak words or express an idea",
+    "forms": [
+      "say",
+      "says",
+      "said",
+      "saying"
+    ]
+  },
+  {
+    "word": "scoff",
+    "ipa": "/skɔːf/",
+    "pos": "Động từ",
+    "meaning_vn": "chế nhạo, cười khẩy mỉa mai",
+    "meaning_eng": "to mock or speak scornfully about an idea or claim",
+    "forms": [
+      "scoff",
+      "scoffs",
+      "scoffed",
+      "scoffing"
+    ]
+  },
+  {
+    "word": "second",
+    "ipa": "/ˈsɛkənd/",
+    "pos": "Danh từ",
+    "meaning_vn": "giây (tích tắc)",
+    "meaning_eng": "a sixtieth of a minute; a very brief moment",
+    "forms": [
+      "second",
+      "seconds"
+    ]
+  },
+  {
+    "word": "secretly",
+    "ipa": "/ˈsiːkrətli/",
+    "pos": "Trạng từ",
+    "meaning_vn": "âm thầm, thầm kín bên trong",
+    "meaning_eng": "privately, without letting others see",
+    "forms": [
+      "secretly"
+    ]
+  },
+  {
+    "word": "seek",
+    "ipa": "/siːk/",
+    "pos": "Động từ",
+    "meaning_vn": "tìm kiếm, mưu cầu",
+    "meaning_eng": "to try to obtain or achieve something",
+    "forms": [
+      "seek",
+      "seeks",
+      "sought",
+      "seeking"
+    ]
+  },
+  {
+    "word": "seeker",
+    "ipa": "/ˈsiːkər/",
+    "pos": "Danh từ",
+    "meaning_vn": "người tìm kiếm, người đi tìm chân lý",
+    "meaning_eng": "a person actively searching for truth, answers, or understanding",
+    "forms": [
+      "seeker",
+      "seekers"
+    ]
+  },
+  {
+    "word": "seem",
+    "ipa": "/siːm/",
+    "pos": "Động từ",
+    "meaning_vn": "dường như, có vẻ",
+    "meaning_eng": "to give the impression of being",
+    "forms": [
+      "seem",
+      "seems",
+      "seemed",
+      "seeming"
+    ]
+  },
+  {
+    "word": "self",
+    "ipa": "/sɛlf/",
+    "pos": "Danh từ",
+    "meaning_vn": "bản thân, con người của chính mình",
+    "meaning_eng": "a person's essential identity or sense of who they are",
+    "forms": [
+      "self",
+      "selves"
+    ]
+  },
+  {
+    "word": "self-acceptance",
+    "ipa": "/ˌsɛlf əkˈsɛptəns/",
+    "pos": "Danh từ",
+    "meaning_vn": "sự tự chấp nhận bản thân",
+    "meaning_eng": "the willingness to embrace who you are, flaws and strengths alike",
+    "forms": [
+      "self-acceptance"
+    ]
+  },
+  {
+    "word": "send out",
+    "ipa": "/sɛnd aʊt/",
+    "pos": "Cụm động từ",
+    "meaning_vn": "gửi đi, nộp đi (hồ sơ xin việc)",
+    "meaning_eng": "to dispatch or submit applications to multiple recipients",
+    "forms": [
+      "send out",
+      "sends out",
+      "sent out",
+      "sending out"
+    ]
+  },
+  {
+    "word": "set a trap",
+    "ipa": "/sɛt ə træp/",
+    "pos": "Cụm động từ",
+    "meaning_vn": "giăng bẫy, đặt bẫy lý lẽ",
+    "meaning_eng": "to lay a rhetorical or situational snare to catch someone off guard",
+    "forms": [
+      "set a trap",
+      "sets a trap",
+      "setting a trap"
+    ]
+  },
+  {
+    "word": "settle for",
+    "ipa": "/ˈsɛtəl fɔːr/",
+    "pos": "Cụm động từ",
+    "meaning_vn": "an phận với, chấp nhận tạm bợ (điều kém cỏi hơn mức đáng có)",
+    "meaning_eng": "to accept something mediocre or less than ideal instead of striving further",
+    "forms": [
+      "settle for",
+      "settles for",
+      "settled for",
+      "settling for"
+    ]
+  },
+  {
+    "word": "shaky",
+    "ipa": "/ˈʃeɪki/",
+    "pos": "Tính từ",
+    "meaning_vn": "chông chênh, lung lay, thiếu vững chắc",
+    "meaning_eng": "unstable, weak, or lacking solid support",
+    "forms": [
+      "shaky",
+      "shakier",
+      "shakiest"
+    ]
+  },
+  {
+    "word": "sharpen",
+    "ipa": "/ˈʃɑːrpən/",
+    "pos": "Động từ",
+    "meaning_vn": "mài giũa, trau dồi sắc bén",
+    "meaning_eng": "to improve and refine a skill to a higher standard",
+    "forms": [
+      "sharpen",
+      "sharpens",
+      "sharpened",
+      "sharpening"
+    ]
+  },
+  {
+    "word": "shift",
+    "ipa": "/ʃɪft/",
+    "pos": "Động từ",
+    "meaning_vn": "chuyển hướng, đổi góc độ",
+    "meaning_eng": "to change the direction or focus of something",
+    "forms": [
+      "shift",
+      "shifts",
+      "shifted",
+      "shifting"
+    ]
+  },
+  {
+    "word": "silently",
+    "ipa": "/ˈsaɪləntli/",
+    "pos": "Trạng từ",
+    "meaning_vn": "âm thầm, lặng lẽ trong lòng",
+    "meaning_eng": "without speaking aloud",
+    "forms": [
+      "silently"
+    ]
+  },
+  {
+    "word": "simply",
+    "ipa": "/ˈsɪmpli/",
+    "pos": "Trạng từ",
+    "meaning_vn": "đơn giản, chỉ là",
+    "meaning_eng": "merely; in a straightforward way",
+    "forms": [
+      "simply"
+    ]
+  },
+  {
+    "word": "skill",
+    "ipa": "/skɪl/",
+    "pos": "Danh từ",
+    "meaning_vn": "kỹ năng, năng lực thực hành",
+    "meaning_eng": "an ability to perform a task well through practice",
+    "forms": [
+      "skill",
+      "skills"
+    ]
+  },
+  {
+    "word": "small",
+    "ipa": "/smɔːl/",
+    "pos": "Tính từ",
+    "meaning_vn": "nhỏ, khiêm tốn",
+    "meaning_eng": "modest in size or scope",
+    "forms": [
+      "small",
+      "smaller",
+      "smallest"
+    ]
+  },
+  {
+    "word": "smile",
+    "ipa": "/smaɪl/",
+    "pos": "Động từ",
+    "meaning_vn": "mỉm cười",
+    "meaning_eng": "to form a warm, pleased expression with the mouth",
+    "forms": [
+      "smile",
+      "smiles",
+      "smiled",
+      "smiling"
+    ]
+  },
+  {
+    "word": "snap",
+    "ipa": "/snæp/",
+    "pos": "Động từ",
+    "meaning_vn": "gằn giọng, nói cộc lốc vì bực tức",
+    "meaning_eng": "to speak abruptly and sharply out of anger or impatience",
+    "forms": [
+      "snap",
+      "snaps",
+      "snapped",
+      "snapping"
+    ]
+  },
+  {
+    "word": "social",
+    "ipa": "/ˈsoʊʃəl/",
+    "pos": "Tính từ",
+    "meaning_vn": "thuộc về xã hội",
+    "meaning_eng": "relating to society and how groups are organized",
+    "forms": [
+      "social"
+    ]
+  },
+  {
+    "word": "Socrates",
+    "ipa": "/ˈsɑːkrəˌtiːz/",
+    "pos": "Tên riêng",
+    "meaning_vn": "Socrates (469-399 TCN), triết gia Hy Lạp cổ đại nổi tiếng với phương pháp đối thoại",
+    "meaning_eng": "the classical Greek philosopher known for the Socratic method of dialogue",
+    "forms": [
+      "Socrates",
+      "Socrates'"
+    ]
+  },
+  {
+    "word": "Socratic",
+    "ipa": "/səˈkrætɪk/",
+    "pos": "Tính từ",
+    "meaning_vn": "thuộc về triết gia Socrates",
+    "meaning_eng": "relating to Socrates or his philosophical method and ideas",
+    "forms": [
+      "Socratic"
+    ]
+  },
+  {
+    "word": "somehow",
+    "ipa": "/ˈsʌmhaʊ/",
+    "pos": "Trạng từ",
+    "meaning_vn": "bằng cách nào đó",
+    "meaning_eng": "in a way that is not yet clear or explained",
+    "forms": [
+      "somehow"
+    ]
+  },
+  {
+    "word": "someone",
+    "ipa": "/ˈsʌmwʌn/",
+    "pos": "Đại từ",
+    "meaning_vn": "ai đó, một người nào đó",
+    "meaning_eng": "an unspecified person",
+    "forms": [
+      "someone"
+    ]
+  },
+  {
+    "word": "someone else",
+    "ipa": "/ˈsʌmwʌn ɛls/",
+    "pos": "Cụm đại từ",
+    "meaning_vn": "một ai khác, người khác",
+    "meaning_eng": "another person different from yourself",
+    "forms": [
+      "someone else",
+      "someone else's"
+    ]
+  },
+  {
+    "word": "sound",
+    "ipa": "/saʊnd/",
+    "pos": "Động từ",
+    "meaning_vn": "nghe có vẻ",
+    "meaning_eng": "to give a particular impression when heard or described",
+    "forms": [
+      "sound",
+      "sounds",
+      "sounded",
+      "sounding"
+    ]
+  },
+  {
+    "word": "spare part",
+    "ipa": "/spɛr pɑːrt/",
+    "pos": "Cụm danh từ",
+    "meaning_vn": "linh kiện thay thế, phụ tùng dự phòng",
+    "meaning_eng": "a duplicate component kept ready to replace a broken part in a machine",
+    "forms": [
+      "spare part",
+      "spare parts"
+    ]
+  },
+  {
+    "word": "spark",
+    "ipa": "/spɑːrk/",
+    "pos": "Động từ",
+    "meaning_vn": "châm ngòi, khơi lên (phản ứng dữ dội)",
+    "meaning_eng": "to trigger or set off a sudden strong reaction",
+    "forms": [
+      "spark",
+      "sparks",
+      "sparked",
+      "sparking"
+    ]
+  },
+  {
+    "word": "specific",
+    "ipa": "/spəˈsɪfɪk/",
+    "pos": "Tính từ",
+    "meaning_vn": "cụ thể, rõ ràng",
+    "meaning_eng": "clearly defined or particular rather than general",
+    "forms": [
+      "specific"
+    ]
+  },
+  {
+    "word": "spot",
+    "ipa": "/spɑːt/",
+    "pos": "Động từ",
+    "meaning_vn": "nhận ra, phát hiện ra",
+    "meaning_eng": "to notice or recognize something hidden or subtle",
+    "forms": [
+      "spot",
+      "spots",
+      "spotted",
+      "spotting"
+    ]
+  },
+  {
+    "word": "spring to one's feet",
+    "ipa": "/sprɪŋ tə wʌnz fiːt/",
+    "pos": "Cụm động từ",
+    "meaning_vn": "bật dậy, đứng phắt dậy",
+    "meaning_eng": "to jump up suddenly from a sitting position",
+    "forms": [
+      "spring to one's feet",
+      "springs to one's feet",
+      "sprang to one's feet",
+      "sprung to one's feet",
+      "springing to one's feet"
+    ]
+  },
+  {
+    "word": "stack",
+    "ipa": "/stæk/",
+    "pos": "Động từ",
+    "meaning_vn": "chất chồng, xếp chồng lên",
+    "meaning_eng": "to pile things neatly one on top of another",
+    "forms": [
+      "stack",
+      "stacks",
+      "stacked",
+      "stacking"
+    ]
+  },
+  {
+    "word": "stare",
+    "ipa": "/stɛr/",
+    "pos": "Động từ",
+    "meaning_vn": "nhìn chằm chằm",
+    "meaning_eng": "to gaze fixedly at someone or something for a long time",
+    "forms": [
+      "stare",
+      "stares",
+      "stared",
+      "staring"
+    ]
+  },
+  {
+    "word": "stark",
+    "ipa": "/stɑːrk/",
+    "pos": "Tính từ",
+    "meaning_vn": "rõ rệt, phũ phàng, khắc nghiệt",
+    "meaning_eng": "harsh, plain, and impossible to ignore",
+    "forms": [
+      "stark"
+    ]
+  },
+  {
+    "word": "starting",
+    "ipa": "/ˈstɑːrtɪŋ/",
+    "pos": "Tính từ",
+    "meaning_vn": "khởi đầu, xuất phát ban đầu",
+    "meaning_eng": "relating to the initial position or resources one begins with",
+    "forms": [
+      "starting"
+    ]
+  },
+  {
+    "word": "starting line",
+    "ipa": "/ˈstɑːrtɪŋ laɪn/",
+    "pos": "Cụm danh từ",
+    "meaning_vn": "vạch xuất phát (điểm khởi đầu chung)",
+    "meaning_eng": "the initial point from which everyone begins a race or career",
+    "forms": [
+      "starting line",
+      "starting lines"
+    ]
+  },
+  {
+    "word": "stay",
+    "ipa": "/steɪ/",
+    "pos": "Động từ",
+    "meaning_vn": "duy trì, tiếp tục ở trạng thái; ở lại",
+    "meaning_eng": "to remain in a particular state or situation",
+    "forms": [
+      "stay",
+      "stays",
+      "stayed",
+      "staying"
+    ]
+  },
+  {
+    "word": "stiff",
+    "ipa": "/stɪf/",
+    "pos": "Tính từ",
+    "meaning_vn": "cứng nhắc, gượng gạo",
+    "meaning_eng": "lacking ease or natural flow in social manner",
+    "forms": [
+      "stiff"
+    ]
+  },
+  {
+    "word": "still",
+    "ipa": "/stɪl/",
+    "pos": "Trạng từ",
+    "meaning_vn": "dù vậy, tuy vậy; nhưng",
+    "meaning_eng": "nevertheless; even so",
+    "forms": [
+      "still"
+    ]
+  },
+  {
+    "word": "stop",
+    "ipa": "/stɑːp/",
+    "pos": "Động từ",
+    "meaning_vn": "ngừng, dừng lại",
+    "meaning_eng": "to quit or cease doing something",
+    "forms": [
+      "stop",
+      "stops",
+      "stopped",
+      "stopping"
+    ]
+  },
+  {
+    "word": "stranger",
+    "ipa": "/ˈstreɪndʒər/",
+    "pos": "Danh từ",
+    "meaning_vn": "người lạ, người chưa từng quen biết",
+    "meaning_eng": "a person whom one does not know",
+    "forms": [
+      "stranger",
+      "strangers"
+    ]
+  },
+  {
+    "word": "street",
+    "ipa": "/striːt/",
+    "pos": "Danh từ",
+    "meaning_vn": "đường phố, con phố",
+    "meaning_eng": "a public road in a city or town",
+    "forms": [
+      "street",
+      "streets"
+    ]
+  },
+  {
+    "word": "strength",
+    "ipa": "/strɛŋθ/",
+    "pos": "Danh từ",
+    "meaning_vn": "thế mạnh, điểm mạnh",
+    "meaning_eng": "a positive quality or capability that works well for someone",
+    "forms": [
+      "strength",
+      "strengths"
+    ]
+  },
+  {
+    "word": "strike a nerve",
+    "ipa": "/straɪk ə nɜːrv/",
+    "pos": "Thành ngữ",
+    "meaning_vn": "chạm đúng chỗ nhạy cảm, nói trúng chỗ nhói của ai",
+    "meaning_eng": "to touch on a sensitive, uncomfortable truth that provokes a reaction",
+    "forms": [
+      "strike a nerve",
+      "strikes a nerve",
+      "struck a nerve",
+      "striking a nerve"
+    ]
+  },
+  {
+    "word": "strong",
+    "ipa": "/strɔːŋ/",
+    "pos": "Tính từ",
+    "meaning_vn": "vững vàng, mạnh mẽ",
+    "meaning_eng": "solid, capable, and well-developed",
+    "forms": [
+      "strong",
+      "stronger",
+      "strongest"
+    ]
+  },
+  {
+    "word": "stuck",
+    "ipa": "/stʌk/",
+    "pos": "Tính từ",
+    "meaning_vn": "mắc kẹt, giậm chân tại chỗ",
+    "meaning_eng": "unable to move forward or make progress",
+    "forms": [
+      "stuck"
+    ]
+  },
+  {
+    "word": "student debt",
+    "ipa": "/ˈstuːdənt dɛt/",
+    "pos": "Cụm danh từ",
+    "meaning_vn": "nợ học phí, khoản nợ sinh viên",
+    "meaning_eng": "money owed for loans taken out to pay for higher education",
+    "forms": [
+      "student debt",
+      "student debts"
+    ]
+  },
+  {
+    "word": "study",
+    "ipa": "/ˈstʌdi/",
+    "pos": "Danh từ",
+    "meaning_vn": "thư phòng, phòng đọc sách",
+    "meaning_eng": "a quiet private room used for reading, writing, and discussion",
+    "forms": [
+      "study",
+      "studies"
+    ]
+  },
+  {
+    "word": "style",
+    "ipa": "/staɪl/",
+    "pos": "Danh từ",
+    "meaning_vn": "phong cách, kiểu cách cá nhân",
+    "meaning_eng": "a characteristic way of behaving, speaking, or working",
+    "forms": [
+      "style",
+      "styles"
+    ]
+  },
+  {
+    "word": "Sunday",
+    "ipa": "/ˈsʌndeɪ/",
+    "pos": "Danh từ",
+    "meaning_vn": "ngày Chủ nhật",
+    "meaning_eng": "the day of the week before Monday",
+    "forms": [
+      "Sunday",
+      "Sundays"
+    ]
+  },
+  {
+    "word": "sunflower",
+    "ipa": "/ˈsʌnˌflaʊər/",
+    "pos": "Danh từ",
+    "meaning_vn": "hoa hướng dương, đóa hướng dương",
+    "meaning_eng": "a tall bright-yellow flower that turns toward the sun",
+    "forms": [
+      "sunflower",
+      "sunflowers"
+    ]
+  },
+  {
+    "word": "swap",
+    "ipa": "/swɑːp/",
+    "pos": "Động từ",
+    "meaning_vn": "tráo đổi, đánh đổi",
+    "meaning_eng": "to trade one thing directly for another",
+    "forms": [
+      "swap",
+      "swaps",
+      "swapped",
+      "swapping"
+    ]
+  },
+  {
+    "word": "sympathy",
+    "ipa": "/ˈsɪmpəθi/",
+    "pos": "Danh từ",
+    "meaning_vn": "sự đồng cảm, thương cảm",
+    "meaning_eng": "feelings of pity and support from others for one's trouble",
+    "forms": [
+      "sympathy"
+    ]
+  },
+  {
+    "word": "take a deep breath",
+    "ipa": "/teɪk ə diːp brɛθ/",
+    "pos": "Cụm động từ",
+    "meaning_vn": "hít một hơi thật sâu",
+    "meaning_eng": "to inhale slowly and deeply to gather calm or focus",
+    "forms": [
+      "take a deep breath",
+      "takes a deep breath",
+      "took a deep breath",
+      "taken a deep breath",
+      "taking a deep breath"
+    ]
+  },
+  {
+    "word": "take the risk",
+    "ipa": "/teɪk ðə rɪsk/",
+    "pos": "Cụm động từ",
+    "meaning_vn": "mạo hiểm, chấp nhận rủi ro",
+    "meaning_eng": "to dare to act even though failure or rejection is possible",
+    "forms": [
+      "take the risk",
+      "takes the risk",
+      "took the risk",
+      "taken the risk",
+      "taking the risk"
+    ]
+  },
+  {
+    "word": "talented",
+    "ipa": "/ˈtæləntɪd/",
+    "pos": "Tính từ",
+    "meaning_vn": "tài năng, có năng lực giỏi",
+    "meaning_eng": "having strong natural aptitude or skill",
+    "forms": [
+      "talented"
+    ]
+  },
+  {
+    "word": "team",
+    "ipa": "/tiːm/",
+    "pos": "Danh từ",
+    "meaning_vn": "nhóm, đội ngũ làm việc chung",
+    "meaning_eng": "a group of people working together toward a shared goal",
+    "forms": [
+      "team",
+      "teams"
+    ]
+  },
+  {
+    "word": "tense",
+    "ipa": "/tɛns/",
+    "pos": "Tính từ",
+    "meaning_vn": "căng thẳng, đầy áp lực",
+    "meaning_eng": "marked by nervous strain or awkward discomfort",
+    "forms": [
+      "tense"
+    ]
+  },
+  {
+    "word": "test",
+    "ipa": "/tɛst/",
+    "pos": "Động từ",
+    "meaning_vn": "kiểm chứng, thử nghiệm năng lực",
+    "meaning_eng": "to put something to practical proof in real conditions",
+    "forms": [
+      "test",
+      "tests",
+      "tested",
+      "testing"
+    ]
+  },
+  {
+    "word": "think",
+    "ipa": "/θɪŋk/",
+    "pos": "Động từ",
+    "meaning_vn": "nghĩ, suy nghĩ",
+    "meaning_eng": "to direct one's mind toward an idea or person",
+    "forms": [
+      "think",
+      "thinks",
+      "thought",
+      "thinking"
+    ]
+  },
+  {
+    "word": "thinker",
+    "ipa": "/ˈθɪŋkər/",
+    "pos": "Danh từ",
+    "meaning_vn": "nhà tư tưởng, triết gia",
+    "meaning_eng": "a person known for deep, influential ideas",
+    "forms": [
+      "thinker",
+      "thinkers"
+    ]
+  },
+  {
+    "word": "though",
+    "ipa": "/ðoʊ/",
+    "pos": "Liên từ",
+    "meaning_vn": "mặc dù, dù vậy",
+    "meaning_eng": "despite the fact that; however",
+    "forms": [
+      "though"
+    ]
+  },
+  {
+    "word": "tilted",
+    "ipa": "/ˈtɪltɪd/",
+    "pos": "Tính từ",
+    "meaning_vn": "nghiêng lệch, mất cân bằng",
+    "meaning_eng": "slanted or uneven instead of level and stable",
+    "forms": [
+      "tilted"
+    ]
+  },
+  {
+    "word": "time",
+    "ipa": "/taɪm/",
+    "pos": "Danh từ",
+    "meaning_vn": "lần; thời gian",
+    "meaning_eng": "an occasion or instance; available hours or duration",
+    "forms": [
+      "time",
+      "times"
+    ]
+  },
+  {
+    "word": "tip",
+    "ipa": "/tɪp/",
+    "pos": "Danh từ",
+    "meaning_vn": "mẹo vặt, lời khuyên nhỏ",
+    "meaning_eng": "a brief practical piece of advice",
+    "forms": [
+      "tip",
+      "tips"
+    ]
+  },
+  {
+    "word": "today",
+    "ipa": "/təˈdeɪ/",
+    "pos": "Trạng từ",
+    "meaning_vn": "hôm nay, ở hiện tại",
+    "meaning_eng": "at the present time in one's life",
+    "forms": [
+      "today"
+    ]
+  },
+  {
+    "word": "tomorrow",
+    "ipa": "/təˈmɑːroʊ/",
+    "pos": "Trạng từ",
+    "meaning_vn": "ngày mai",
+    "meaning_eng": "on the day after today",
+    "forms": [
+      "tomorrow"
+    ]
+  },
+  {
+    "word": "tool",
+    "ipa": "/tuːl/",
+    "pos": "Danh từ",
+    "meaning_vn": "công cụ, phương tiện",
+    "meaning_eng": "a practical resource or skill used to accomplish something",
+    "forms": [
+      "tool",
+      "tools"
+    ]
+  },
+  {
+    "word": "tough",
+    "ipa": "/tʌf/",
+    "pos": "Tính từ",
+    "meaning_vn": "khó nhằn, hóc búa, gai góc",
+    "meaning_eng": "difficult to face or resolve",
+    "forms": [
+      "tough",
+      "tougher",
+      "toughest"
+    ]
+  },
+  {
+    "word": "toxic",
+    "ipa": "/ˈtɑːksɪk/",
+    "pos": "Tính từ",
+    "meaning_vn": "độc hại (môi trường làm việc)",
+    "meaning_eng": "harmful and unhealthy emotionally or psychologically",
+    "forms": [
+      "toxic"
+    ]
+  },
+  {
+    "word": "trade-off",
+    "ipa": "/ˈtreɪd ˌɔːf/",
+    "pos": "Danh từ",
+    "meaning_vn": "sự đánh đổi, sự cân nhắc được mất",
+    "meaning_eng": "a compromise in which gaining one benefit means accepting a cost",
+    "forms": [
+      "trade-off",
+      "trade-offs"
+    ]
+  },
+  {
+    "word": "trap",
+    "ipa": "/træp/",
+    "pos": "Danh từ",
+    "meaning_vn": "cái bẫy, câu hỏi gài bẫy",
+    "meaning_eng": "a clever trick meant to catch someone in a contradiction",
+    "forms": [
+      "trap",
+      "traps"
+    ]
+  },
+  {
+    "word": "trapped",
+    "ipa": "/træpt/",
+    "pos": "Tính từ",
+    "meaning_vn": "mắc kẹt, bị trói buộc không lối thoát",
+    "meaning_eng": "feeling stuck in a bad situation with no easy escape",
+    "forms": [
+      "trapped"
+    ]
+  },
+  {
+    "word": "true",
+    "ipa": "/truː/",
+    "pos": "Tính từ",
+    "meaning_vn": "đích thực, thực tế",
+    "meaning_eng": "genuine, real, and accurate",
+    "forms": [
+      "true"
+    ]
+  },
+  {
+    "word": "try",
+    "ipa": "/traɪ/",
+    "pos": "Động từ",
+    "meaning_vn": "cố gắng, nỗ lực thử làm gì",
+    "meaning_eng": "to make an effort to achieve or figure out something",
+    "forms": [
+      "try",
+      "tries",
+      "tried",
+      "trying"
+    ]
+  },
+  {
+    "word": "two",
+    "ipa": "/tuː/",
+    "pos": "Số từ",
+    "meaning_vn": "hai",
+    "meaning_eng": "the number 2",
+    "forms": [
+      "two"
+    ]
+  },
+  {
+    "word": "understanding",
+    "ipa": "/ˌʌndərˈstændɪŋ/",
+    "pos": "Danh từ",
+    "meaning_vn": "sự hiểu biết, nhận thức thấu đáo",
+    "meaning_eng": "clear comprehension or insight into how something works",
+    "forms": [
+      "understanding"
+    ]
+  },
+  {
+    "word": "unfair",
+    "ipa": "/ʌnˈfɛr/",
+    "pos": "Tính từ",
+    "meaning_vn": "bất công, không công bằng",
+    "meaning_eng": "not treating people equally or justly",
+    "forms": [
+      "unfair"
+    ]
+  },
+  {
+    "word": "unfazed",
+    "ipa": "/ʌnˈfeɪzd/",
+    "pos": "Tính từ",
+    "meaning_vn": "không hề nao núng, bình thản",
+    "meaning_eng": "calm and untroubled despite criticism or provocation",
+    "forms": [
+      "unfazed"
+    ]
+  },
+  {
+    "word": "unhappiness",
+    "ipa": "/ʌnˈhæpinəs/",
+    "pos": "Danh từ",
+    "meaning_vn": "nỗi bất hạnh, sự không hạnh phúc",
+    "meaning_eng": "the condition of feeling miserable or unfulfilled",
+    "forms": [
+      "unhappiness"
+    ]
+  },
+  {
+    "word": "unhappy",
+    "ipa": "/ʌnˈhæpi/",
+    "pos": "Tính từ",
+    "meaning_vn": "bất hạnh, không vui vẻ",
+    "meaning_eng": "sad, dissatisfied, or miserable",
+    "forms": [
+      "unhappy"
+    ]
+  },
+  {
+    "word": "unjust",
+    "ipa": "/ʌnˈdʒʌst/",
+    "pos": "Tính từ",
+    "meaning_vn": "bất công, phi lý",
+    "meaning_eng": "unfair and lacking justice",
+    "forms": [
+      "unjust"
+    ]
+  },
+  {
+    "word": "urge",
+    "ipa": "/ɜːrdʒ/",
+    "pos": "Động từ",
+    "meaning_vn": "khuyên nhủ, thúc giục chân thành",
+    "meaning_eng": "to strongly encourage or advise someone to do something",
+    "forms": [
+      "urge",
+      "urges",
+      "urged",
+      "urging"
+    ]
+  },
+  {
+    "word": "use",
+    "ipa": "/juːz/",
+    "pos": "Động từ",
+    "meaning_vn": "sử dụng, dùng",
+    "meaning_eng": "to employ a method, skill, or tool for a purpose",
+    "forms": [
+      "use",
+      "uses",
+      "used",
+      "using"
+    ]
+  },
+  {
+    "word": "Vienna",
+    "ipa": "/viˈɛnə/",
+    "pos": "Tên riêng",
+    "meaning_vn": "thành Vienna, thủ đô nước Áo nơi Adler sinh sống và thảo luận học thuật",
+    "meaning_eng": "the capital of Austria, where Alfred Adler held discussions in cafes",
+    "forms": [
+      "Vienna"
+    ]
+  },
+  {
+    "word": "voice",
+    "ipa": "/vɔɪs/",
+    "pos": "Danh từ",
+    "meaning_vn": "tiếng nói, quan điểm riêng",
+    "meaning_eng": "one's authentic opinion or right to express ideas",
+    "forms": [
+      "voice",
+      "voices"
+    ]
+  },
+  {
+    "word": "vow",
+    "ipa": "/vaʊ/",
+    "pos": "Động từ",
+    "meaning_vn": "thề, tự hứa quyết liệt",
+    "meaning_eng": "to make a solemn, determined promise to oneself",
+    "forms": [
+      "vow",
+      "vows",
+      "vowed",
+      "vowing"
+    ]
+  },
+  {
+    "word": "wait",
+    "ipa": "/weɪt/",
+    "pos": "Động từ / Thán từ",
+    "meaning_vn": "khoan đã, đợi một chút",
+    "meaning_eng": "used to ask someone to pause before continuing",
+    "forms": [
+      "wait",
+      "waits",
+      "waited",
+      "waiting"
+    ]
+  },
+  {
+    "word": "walk into",
+    "ipa": "/wɔːk ˈɪntuː/",
+    "pos": "Cụm động từ",
+    "meaning_vn": "bước vào (phòng họp, không gian nào đó)",
+    "meaning_eng": "to enter a room or gathering confidently",
+    "forms": [
+      "walk into",
+      "walks into",
+      "walked into",
+      "walking into"
+    ]
+  },
+  {
+    "word": "want",
+    "ipa": "/wɑːnt/",
+    "pos": "Động từ",
+    "meaning_vn": "muốn, mong muốn",
+    "meaning_eng": "to wish for or desire something",
+    "forms": [
+      "want",
+      "wants",
+      "wanted",
+      "wanting"
+    ]
+  },
+  {
+    "word": "warm",
+    "ipa": "/wɔːrm/",
+    "pos": "Tính từ",
+    "meaning_vn": "ấm áp, thân thiện",
+    "meaning_eng": "friendly, welcoming, and comfortable emotionally",
+    "forms": [
+      "warm",
+      "warmer",
+      "warmest"
+    ]
+  },
+  {
+    "word": "warm up",
+    "ipa": "/wɔːrm ʌp/",
+    "pos": "Cụm động từ",
+    "meaning_vn": "làm ấm bầu không khí, khiến mọi người cởi mở hơn",
+    "meaning_eng": "to make a room, mood, or group friendlier and more relaxed",
+    "forms": [
+      "warm up",
+      "warms up",
+      "warmed up",
+      "warming up"
+    ]
+  },
+  {
+    "word": "way",
+    "ipa": "/weɪ/",
+    "pos": "Danh từ",
+    "meaning_vn": "cách thức, phương pháp",
+    "meaning_eng": "the manner or method in which someone does something",
+    "forms": [
+      "way",
+      "ways"
+    ]
+  },
+  {
+    "word": "wealth",
+    "ipa": "/wɛlθ/",
+    "pos": "Danh từ",
+    "meaning_vn": "sự giàu có, gia cảnh khá giả",
+    "meaning_eng": "abundance of money and material resources",
+    "forms": [
+      "wealth"
+    ]
+  },
+  {
+    "word": "while",
+    "ipa": "/waɪl/",
+    "pos": "Liên từ",
+    "meaning_vn": "trong khi (đối lập hoặc diễn ra song song)",
+    "meaning_eng": "whereas; at the same time as",
+    "forms": [
+      "while"
+    ]
+  },
+  {
+    "word": "whoa",
+    "ipa": "/woʊ/",
+    "pos": "Thán từ",
+    "meaning_vn": "ồ, chà (thể hiện sự giật mình hoặc ngỡ ngàng)",
+    "meaning_eng": "used to express sudden surprise or realization",
+    "forms": [
+      "whoa"
+    ]
+  },
+  {
+    "word": "wholesale",
+    "ipa": "/ˈhoʊlˌseɪl/",
+    "pos": "Tính từ",
+    "meaning_vn": "toàn bộ, triệt để, thay sạch từ đầu đến cuối",
+    "meaning_eng": "complete, sweeping, and done on a total scale",
+    "forms": [
+      "wholesale"
+    ]
+  },
+  {
+    "word": "win over",
+    "ipa": "/wɪn ˈoʊvər/",
+    "pos": "Cụm động từ",
+    "meaning_vn": "chinh phục, lấy được thiện cảm của ai",
+    "meaning_eng": "to gain someone's trust, affection, or support",
+    "forms": [
+      "win over",
+      "wins over",
+      "won over",
+      "winning over",
+      "win ... over",
+      "wins ... over",
+      "won ... over",
+      "winning ... over"
+    ]
+  },
+  {
+    "word": "wish",
+    "ipa": "/wɪʃ/",
+    "pos": "Động từ",
+    "meaning_vn": "ao ước, ước gì",
+    "meaning_eng": "to want something unrealistic or different from reality",
+    "forms": [
+      "wish",
+      "wishes",
+      "wished",
+      "wishing"
+    ]
+  },
+  {
+    "word": "within one's reach",
+    "ipa": "/wɪˈðɪn wʌnz riːtʃ/",
+    "pos": "Cụm giới từ",
+    "meaning_vn": "trong tầm tay, trong phạm vi khả năng của ai",
+    "meaning_eng": "accessible and realistic for someone to use or achieve",
+    "forms": [
+      "within one's reach"
+    ]
+  },
+  {
+    "word": "work",
+    "ipa": "/wɜːrk/",
+    "pos": "Động từ / Danh từ",
+    "meaning_vn": "làm việc, vận hành; công việc, môi trường làm việc",
+    "meaning_eng": "to operate or perform tasks in a certain style; one's job or workplace",
+    "forms": [
+      "work",
+      "works",
+      "worked",
+      "working"
+    ]
+  },
+  {
+    "word": "world",
+    "ipa": "/wɜːrld/",
+    "pos": "Danh từ",
+    "meaning_vn": "thế giới, xã hội xung quanh",
+    "meaning_eng": "society and the broader environment around us",
+    "forms": [
+      "world",
+      "worlds"
+    ]
+  },
+  {
+    "word": "wrongdoer",
+    "ipa": "/ˈrɔːŋˌduːər/",
+    "pos": "Danh từ",
+    "meaning_vn": "kẻ làm điều sai trái, người phạm lỗi",
+    "meaning_eng": "a person who commits an illegal or harmful act",
+    "forms": [
+      "wrongdoer",
+      "wrongdoers"
+    ]
+  },
+  {
+    "word": "Y",
+    "ipa": "/waɪ/",
+    "pos": "Tên riêng",
+    "meaning_vn": "Y (tên người bạn cởi mở, rạng rỡ như đóa hướng dương của chàng thanh niên)",
+    "meaning_eng": "Y, the youth's outgoing and widely liked friend in the dialogue",
+    "forms": [
+      "Y"
+    ]
+  },
+  {
+    "word": "youth",
+    "ipa": "/juːθ/",
+    "pos": "Danh từ",
+    "meaning_vn": "chàng thanh niên, chàng trai trẻ",
+    "meaning_eng": "the young man debating with the philosopher",
+    "forms": [
+      "youth",
+      "youths"
+    ]
+  },
+  {
+    "word": "zero",
+    "ipa": "/ˈzɪroʊ/",
+    "pos": "Số từ / Từ hạn định",
+    "meaning_vn": "không có, bằng không",
+    "meaning_eng": "none at all; no amount of",
+    "forms": [
+      "zero"
+    ]
+  }
+]
