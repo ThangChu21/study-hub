@@ -1,10 +1,10 @@
-# Thư viện học tập (web)
+# Thư viện học tập (Web)
 
-Trang web tĩnh học English + Chinese, phục vụ bằng GitHub Pages.
+Trang web tĩnh học English + Chinese đa thiết bị, phục vụ bằng GitHub Pages.
 
-- `/` — trang chọn ngôn ngữ
-- `/english/` — English Studio
-- `/chinese/` — Chinese Studio (中文工作室)
+- `/` — Trang chọn môn học
+- `/english/` — English Studio (chế độ đọc & nghe sạch, hỗ trợ chạm tra từ trên điện thoại/iPad)
+- `/chinese/` — 中文工作室 · HSK Studio
 
-Cập nhật bằng cách nháy đúp `DONG_BO_WEB.bat` ở thư mục `_publish` trên máy nhà.
-Quay lại bản trước bằng `QUAY_LAI.bat`. Không sửa tay vào repo này.
+Cập nhật bằng cách nháy đúp `CAP_NHAT_WEB.bat` ngay tại `D:\ngoại ngữ\` (hoặc AI tự đồng bộ sau khi soạn bài).
+Quay lại bản trước bằng `_publish\QUAY_LAI.bat`. Không sửa tay trực tiếp trong thư mục `repo` này.

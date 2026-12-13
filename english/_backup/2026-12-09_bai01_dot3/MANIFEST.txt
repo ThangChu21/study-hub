@@ -1,4 +1,0 @@
-lesson.json 27830B mtime=2026-12-09T21:50:10
-lexicon.json 87290B mtime=2026-12-09T21:50:34
-ROADMAP.md 6016B mtime=2026-12-06T08:51:56
-lexicon_entries=303

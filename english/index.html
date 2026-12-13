@@ -532,6 +532,22 @@ textarea:focus-visible {
     font-weight: 600;
 }
 
+.web-hub-link {
+    display: none;
+    text-decoration: none;
+}
+
+body.is-web-mirror .web-hub-link {
+    display: inline-flex;
+    align-items: center;
+}
+
+body.is-web-mirror .progress-strip,
+body.is-web-mirror .sb-progress-tag,
+body.is-web-mirror .progress-pill[data-d1-sync] {
+    display: none !important;
+}
+
 .btn-primary-text {
     background: var(--accent);
     border: 1px solid var(--accent);
@@ -2581,7 +2597,7 @@ body.clean-read .v-tok:hover {
     }
 
     .content-wrap {
-        padding: 16px 14px 156px;
+        padding: 16px 14px calc(156px + env(safe-area-inset-bottom, 0px));
     }
 
     .lesson-title {
@@ -2621,7 +2637,14 @@ body.clean-read .v-tok:hover {
         bottom: 0;
         left: 0;
         right: 0;
-        padding: 8px 12px;
+        padding: 8px 12px calc(8px + env(safe-area-inset-bottom, 0px));
+    }
+
+    .audio-dock .btn-primary-text,
+    .audio-dock .btn-quiet,
+    .audio-dock .track-btn,
+    .audio-dock .spd-btn {
+        min-height: 36px;
     }
 
     .audio-dock-inner {
@@ -2710,6 +2733,7 @@ body.clean-read .v-tok:hover {
         <header id="top-bar" class="top-bar">
             <div class="top-bar-inner">
                 <div class="top-left">
+                    <a id="web-hub-link" class="btn-quiet web-hub-link" href="../">Thư viện</a>
                     <button id="btn-open-sidebar" class="btn-quiet" type="button">Mục lục</button>
                     <button id="btn-font-dec-top" class="btn-quiet" type="button" title="Giảm cỡ chữ" aria-label="Giảm cỡ chữ đọc">A-</button>
                     <button id="btn-font-inc-top" class="btn-quiet" type="button" title="Tăng cỡ chữ" aria-label="Tăng cỡ chữ đọc">A+</button>
@@ -2772,6 +2796,22 @@ body.clean-read .v-tok:hover {
 
 (function () {
     const STATE_KEY = 'eng_studio_v4_state';
+    const IS_WEB_MIRROR = Boolean(
+        typeof window !== 'undefined' &&
+        window.location &&
+        /^https?:$/i.test(window.location.protocol || '') &&
+        !/^(localhost|127\.0\.0\.1|\[::1\])$/i.test(window.location.hostname || '')
+    );
+    if (IS_WEB_MIRROR && document.body && document.body.classList) {
+        document.body.classList.add('is-web-mirror');
+    }
+    function isCoarseTouchDevice() {
+        return Boolean(
+            typeof window !== 'undefined' &&
+            typeof window.matchMedia === 'function' &&
+            window.matchMedia('(pointer: coarse)').matches
+        );
+    }
     // Leave as null to keep sync fully disabled. Fill with the Firebase web config object to enable.
     const DICT_CACHE_KEY = 'eng_studio_v4_dict_cache';
     const DICT_CACHE_MAX = 200;
@@ -5176,7 +5216,7 @@ body.clean-read .v-tok:hover {
                     <span>${counts.context} Context Vocab</span>
                     ${counts.glossary ? `<span class="meta-sep">·</span><span>${counts.glossary} Chú thích</span>` : ''}
                     ${counts.recycled ? `<span class="meta-sep">·</span><span>${counts.recycled} Ôn lại</span>` : ''}
-                    ${L.apkg_path ? `<span class="meta-sep">·</span><a class="meta-link" href="${escAttr(L.apkg_path)}" download>Tải lesson.apkg</a>` : ''}
+                    ${L.apkg_path && !IS_WEB_MIRROR ? `<span class="meta-sep">·</span><a class="meta-link" href="${escAttr(L.apkg_path)}" download>Tải lesson.apkg</a>` : ''}
                 </div>
                 <div class="progress-strip">
                     <span class="progress-label">Tiến độ:</span>
@@ -5353,7 +5393,7 @@ body.clean-read .v-tok:hover {
                         <button type="button" class="btn-quiet ${state.blurMeanings ? 'active' : ''}" id="btn-toggle-blur">Ẩn nghĩa (60s)</button>
                     </div>
                     <div class="pill-group">
-                        ${L.apkg_path ? `<a class="btn-quiet btn-apkg-inline" href="${escAttr(L.apkg_path)}" download>Tải lesson.apkg</a>` : ''}
+                        ${L.apkg_path && !IS_WEB_MIRROR ? `<a class="btn-quiet btn-apkg-inline" href="${escAttr(L.apkg_path)}" download>Tải lesson.apkg</a>` : ''}
                         <input class="search-box" id="vocab-search" type="search" placeholder="Tìm trong bài..." value="${escAttr(state.vocabSearch)}">
                     </div>
                 </div>
@@ -7381,7 +7421,9 @@ body.clean-read .v-tok:hover {
                             podTurn.classList.add('revealed');
                             return;
                         }
-                        if (clickedTok || e.altKey || e.detail >= 2) {
+                        const touchHit = isCoarseTouchDevice() ? resolveWordHitAtPoint(e.clientX, e.clientY) : null;
+                        const tappedTouchWord = Boolean(touchHit && (touchHit.kind === 'vtok' || touchHit.kind === 'plain'));
+                        if (clickedTok || tappedTouchWord || e.altKey || e.detail >= 2) {
                             cancelPendingPodCollapse(podTurn);
                         } else {
                             const sel = typeof window.getSelection === 'function' ? window.getSelection() : null;
@@ -7404,7 +7446,10 @@ body.clean-read .v-tok:hover {
             }
 
             // Alt + Click: resolve enclosing multi-word lexicon phrases even over .v-tok
-            if (e.altKey && !e.ctrlKey && !e.metaKey) {
+            const activeSel = typeof window.getSelection === 'function' ? window.getSelection() : null;
+            const hasNonEmptySelection = Boolean(activeSel && !activeSel.isCollapsed && activeSel.toString().trim());
+            const useTouchTapLookup = isCoarseTouchDevice() && !hasNonEmptySelection && !e.ctrlKey && !e.metaKey && !e.shiftKey;
+            if ((e.altKey && !e.ctrlKey && !e.metaKey) || useTouchTapLookup) {
                 const hit = inspectWordAtPoint(e.clientX, e.clientY, { pinned: true });
                 if (hit && hit.kind === 'vtok') {
                     e._keepTooltipOpen = true;
