@@ -4497,7 +4497,7 @@ body.clean-read .v-tok:hover {
                 const cardCount = (l.counts ? (l.counts.active || 0) + (l.counts.context || 0) : 0);
                 html += `<button type="button" class="sb-item ${isActive ? 'active' : ''}" data-lesson-idx="${idx}">
                     <span class="sb-item-title">Bài ${String(idx + 1).padStart(2, '0')} · ${esc(l.title)}</span>
-                    <span class="sb-item-meta">${esc(l.date)} · ${cardCount} thẻ · <span class="sb-progress-tag ${done === 3 ? 'is-done' : ''}" data-lesson-id="${escAttr(l.id)}">${done}/3</span></span>
+                    <span class="sb-item-meta">${esc(l.date)} · ${cardCount} thẻ${IS_WEB_MIRROR ? '' : ` · <span class="sb-progress-tag ${done === 3 ? 'is-done' : ''}" data-lesson-id="${escAttr(l.id)}">${done}/3</span>`}</span>
                 </button>`;
             });
             html += '</div></div>';
